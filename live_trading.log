@@ -1,0 +1,3801 @@
+2026-02-16 21:20:51,873 - 
+======================================================================
+2026-02-16 21:20:51,874 - LIVE TRADING BOT v6.0 - STARTING
+2026-02-16 21:20:51,874 - ======================================================================
+2026-02-16 21:20:51,874 - CONFIGURATION:
+2026-02-16 21:20:51,874 -   Private Key: 0xf87956d6...c214b837
+2026-02-16 21:20:51,874 -   Balance: $20.00
+2026-02-16 21:20:51,874 -   Min Edge: 0.8% (AGGRESSIVE)
+2026-02-16 21:20:51,874 -   Auto-Execute: Enabled (if py-clob-client installed)
+2026-02-16 21:20:51,874 - ======================================================================
+2026-02-16 21:20:51,875 - 
+WARNING: This bot will execute REAL trades on Polymarket!
+2026-02-16 21:20:51,875 - Make sure you have:
+2026-02-16 21:20:51,875 -   1. MATIC for gas fees on Polygon network
+2026-02-16 21:20:51,876 -   2. USDC in your Polymarket account
+2026-02-16 21:20:51,876 -   3. Installed: pip install py-clob-client web3 eth-account
+2026-02-16 21:20:51,876 - 
+Starting in 3 seconds...
+
+2026-02-16 21:20:55,870 - [INIT] Initializing Polymarket client...
+2026-02-16 21:20:55,894 - [SUCCESS] Polymarket client initialized - AUTO-TRADING ENABLED
+2026-02-16 21:20:55,894 - [READY] Bot will execute trades automatically with $0.50 - $4.00
+2026-02-16 21:20:55,894 - ======================================================================
+2026-02-16 21:20:55,894 - Balance: $20.00
+2026-02-16 21:20:55,894 - Min edge: 0.8% (AGGRESSIVE)
+2026-02-16 21:20:55,894 - Bet range: $0.50 - $4.00
+2026-02-16 21:20:55,894 - Max positions: 5
+2026-02-16 21:20:55,894 - Stop loss: $10.00
+2026-02-16 21:20:55,894 - Auto-trading: ENABLED
+2026-02-16 21:20:55,894 - ======================================================================
+2026-02-16 21:20:55,899 - 
+[LIVE TRADING BOT] Initialized and ready!
+2026-02-16 21:20:55,899 - [STRATEGY] Aggressive arbitrage - catches small opportunities
+2026-02-16 21:20:55,899 - [SCAN] Every 500ms (2x per second)
+2026-02-16 21:20:55,899 - 
+
+2026-02-16 21:20:55,900 - [STARTING] Live trading bot...
+2026-02-16 21:20:55,900 - [INFO] Press Ctrl+C to stop safely
+
+2026-02-16 21:21:05,445 - 
+[STATS] Runtime: 10s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:21:15,455 - 
+[STATS] Runtime: 20s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:21:25,484 - 
+[STATS] Runtime: 30s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:21:35,511 - 
+[STATS] Runtime: 40s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:21:45,506 - 
+[STATS] Runtime: 50s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:21:55,545 - 
+[STATS] Runtime: 60s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:22:05,541 - 
+[STATS] Runtime: 70s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:22:15,553 - 
+[STATS] Runtime: 80s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:22:25,583 - 
+[STATS] Runtime: 90s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:22:35,582 - 
+[STATS] Runtime: 100s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:22:45,608 - 
+[STATS] Runtime: 110s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:22:55,613 - 
+[STATS] Runtime: 120s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:23:05,650 - 
+[STATS] Runtime: 130s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:23:15,642 - 
+[STATS] Runtime: 140s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:23:25,666 - 
+[STATS] Runtime: 150s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:23:35,675 - 
+[STATS] Runtime: 160s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:23:45,690 - 
+[STATS] Runtime: 170s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:23:55,706 - 
+[STATS] Runtime: 180s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:24:05,728 - 
+[STATS] Runtime: 190s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:24:15,744 - 
+[STATS] Runtime: 200s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:24:25,764 - 
+[STATS] Runtime: 210s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:24:35,803 - 
+[STATS] Runtime: 220s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:24:45,794 - 
+[STATS] Runtime: 230s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:24:55,806 - 
+[STATS] Runtime: 240s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:25:05,819 - 
+[STATS] Runtime: 250s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:25:15,835 - 
+[STATS] Runtime: 260s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:25:25,851 - 
+[STATS] Runtime: 270s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:25:35,876 - 
+[STATS] Runtime: 280s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:25:45,879 - 
+[STATS] Runtime: 290s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:25:55,899 - 
+[STATS] Runtime: 300s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:26:05,909 - 
+[STATS] Runtime: 310s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:26:15,927 - 
+[STATS] Runtime: 320s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:26:25,943 - 
+[STATS] Runtime: 330s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:26:35,975 - 
+[STATS] Runtime: 340s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:26:45,981 - 
+[STATS] Runtime: 350s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:26:55,995 - 
+[STATS] Runtime: 360s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:27:06,015 - 
+[STATS] Runtime: 370s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:27:16,034 - 
+[STATS] Runtime: 380s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:27:26,047 - 
+[STATS] Runtime: 390s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:27:36,066 - 
+[STATS] Runtime: 400s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:27:46,094 - 
+[STATS] Runtime: 410s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:27:56,099 - 
+[STATS] Runtime: 420s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:28:06,117 - 
+[STATS] Runtime: 430s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:28:16,143 - 
+[STATS] Runtime: 440s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:28:26,150 - 
+[STATS] Runtime: 450s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:28:36,158 - 
+[STATS] Runtime: 460s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:28:46,197 - 
+[STATS] Runtime: 470s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:28:56,192 - 
+[STATS] Runtime: 480s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:29:06,206 - 
+[STATS] Runtime: 490s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:29:16,225 - 
+[STATS] Runtime: 500s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:29:26,244 - 
+[STATS] Runtime: 510s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:29:36,264 - 
+[STATS] Runtime: 520s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:29:46,300 - 
+[STATS] Runtime: 530s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:29:56,302 - 
+[STATS] Runtime: 540s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:44:39,720 - 
+======================================================================
+2026-02-16 21:44:39,720 - LIVE TRADING BOT v6.0 - STARTING
+2026-02-16 21:44:39,720 - ======================================================================
+2026-02-16 21:44:39,720 - CONFIGURATION:
+2026-02-16 21:44:39,720 -   Private Key: 0xf87956d6...c214b837
+2026-02-16 21:44:39,721 -   Balance: $20.00
+2026-02-16 21:44:39,721 -   Min Edge: 0.8% (AGGRESSIVE)
+2026-02-16 21:44:39,721 -   Auto-Execute: Enabled (if py-clob-client installed)
+2026-02-16 21:44:39,721 - ======================================================================
+2026-02-16 21:44:39,721 - 
+WARNING: This bot will execute REAL trades on Polymarket!
+2026-02-16 21:44:39,721 - Make sure you have:
+2026-02-16 21:44:39,721 -   1. MATIC for gas fees on Polygon network
+2026-02-16 21:44:39,721 -   2. USDC in your Polymarket account
+2026-02-16 21:44:39,721 -   3. Installed: pip install py-clob-client web3 eth-account
+2026-02-16 21:44:39,721 - 
+Starting in 3 seconds...
+
+2026-02-16 21:44:43,222 - [INIT] Initializing Polymarket client...
+2026-02-16 21:44:43,225 - [SUCCESS] Polymarket client initialized - AUTO-TRADING ENABLED
+2026-02-16 21:44:43,226 - [READY] Bot will execute trades automatically with $0.50 - $4.00
+2026-02-16 21:44:43,226 - ======================================================================
+2026-02-16 21:44:43,226 - Balance: $20.00
+2026-02-16 21:44:43,226 - Min edge: 0.8% (AGGRESSIVE)
+2026-02-16 21:44:43,226 - Bet range: $0.50 - $4.00
+2026-02-16 21:44:43,226 - Max positions: 5
+2026-02-16 21:44:43,226 - Stop loss: $10.00
+2026-02-16 21:44:43,226 - Auto-trading: ENABLED
+2026-02-16 21:44:43,226 - ======================================================================
+2026-02-16 21:44:43,228 - 
+[LIVE TRADING BOT] Initialized and ready!
+2026-02-16 21:44:43,228 - [STRATEGY] Aggressive arbitrage - catches small opportunities
+2026-02-16 21:44:43,228 - [SCAN] Every 500ms (2x per second)
+2026-02-16 21:44:43,228 - 
+
+2026-02-16 21:44:43,228 - [STARTING] Live trading bot...
+2026-02-16 21:44:43,228 - [INFO] Press Ctrl+C to stop safely
+
+2026-02-16 21:44:52,780 - 
+[STATS] Runtime: 10s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:46:29,146 - 
+======================================================================
+2026-02-16 21:46:29,146 - LIVE TRADING BOT v6.0 - STARTING
+2026-02-16 21:46:29,146 - ======================================================================
+2026-02-16 21:46:29,146 - CONFIGURATION:
+2026-02-16 21:46:29,146 -   Private Key: 0xf87956d6...c214b837
+2026-02-16 21:46:29,147 -   Balance: $18.74
+2026-02-16 21:46:29,147 -   Min Edge: 0.8% (AGGRESSIVE)
+2026-02-16 21:46:29,147 -   Auto-Execute: Enabled (if py-clob-client installed)
+2026-02-16 21:46:29,147 - ======================================================================
+2026-02-16 21:46:29,147 - 
+WARNING: This bot will execute REAL trades on Polymarket!
+2026-02-16 21:46:29,147 - Make sure you have:
+2026-02-16 21:46:29,147 -   1. MATIC for gas fees on Polygon network
+2026-02-16 21:46:29,147 -   2. USDC in your Polymarket account
+2026-02-16 21:46:29,147 -   3. Installed: pip install py-clob-client web3 eth-account
+2026-02-16 21:46:29,147 - 
+Starting in 3 seconds...
+
+2026-02-16 21:46:32,642 - [INIT] Initializing Polymarket client...
+2026-02-16 21:46:32,645 - [SUCCESS] Polymarket client initialized - AUTO-TRADING ENABLED
+2026-02-16 21:46:32,645 - [READY] Bot will execute trades automatically with $0.50 - $4.00
+2026-02-16 21:46:32,645 - ======================================================================
+2026-02-16 21:46:32,645 - Balance: $18.74
+2026-02-16 21:46:32,645 - Min edge: 0.8% (AGGRESSIVE)
+2026-02-16 21:46:32,645 - Bet range: $0.50 - $4.00
+2026-02-16 21:46:32,645 - Max positions: 5
+2026-02-16 21:46:32,645 - Stop loss: $9.37
+2026-02-16 21:46:32,645 - Auto-trading: ENABLED
+2026-02-16 21:46:32,645 - ======================================================================
+2026-02-16 21:46:32,647 - 
+[LIVE TRADING BOT] Initialized and ready!
+2026-02-16 21:46:32,647 - [STRATEGY] Aggressive arbitrage - catches small opportunities
+2026-02-16 21:46:32,647 - [SCAN] Every 500ms (2x per second)
+2026-02-16 21:46:32,647 - 
+
+2026-02-16 21:46:32,647 - [STARTING] Live trading bot...
+2026-02-16 21:46:32,647 - [INFO] Press Ctrl+C to stop safely
+
+2026-02-16 21:46:42,189 - 
+[STATS] Runtime: 10s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:46:52,207 - 
+[STATS] Runtime: 20s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:47:02,216 - 
+[STATS] Runtime: 30s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:47:12,232 - 
+[STATS] Runtime: 40s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:47:22,265 - 
+[STATS] Runtime: 50s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:47:32,274 - 
+[STATS] Runtime: 60s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:47:42,291 - 
+[STATS] Runtime: 70s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:47:52,296 - 
+[STATS] Runtime: 80s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:48:02,322 - 
+[STATS] Runtime: 90s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:48:12,334 - 
+[STATS] Runtime: 100s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:48:22,341 - 
+[STATS] Runtime: 110s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:48:32,355 - 
+[STATS] Runtime: 120s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:48:42,372 - 
+[STATS] Runtime: 130s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:48:52,411 - 
+[STATS] Runtime: 140s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:49:02,419 - 
+[STATS] Runtime: 150s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:49:12,436 - 
+[STATS] Runtime: 160s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:49:22,448 - 
+[STATS] Runtime: 170s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:49:32,470 - 
+[STATS] Runtime: 180s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:49:42,491 - 
+[STATS] Runtime: 190s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:49:52,512 - 
+[STATS] Runtime: 200s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:50:02,521 - 
+[STATS] Runtime: 210s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:50:12,549 - 
+[STATS] Runtime: 220s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:50:22,548 - 
+[STATS] Runtime: 230s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:50:32,569 - 
+[STATS] Runtime: 240s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:50:42,582 - 
+[STATS] Runtime: 250s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:50:52,614 - 
+[STATS] Runtime: 260s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:51:02,631 - 
+[STATS] Runtime: 270s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:51:12,629 - 
+[STATS] Runtime: 280s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:51:22,656 - 
+[STATS] Runtime: 290s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:51:32,681 - 
+[STATS] Runtime: 300s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:51:42,681 - 
+[STATS] Runtime: 310s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:51:52,714 - 
+[STATS] Runtime: 320s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:52:02,721 - 
+[STATS] Runtime: 330s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:52:12,744 - 
+[STATS] Runtime: 340s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:52:22,755 - 
+[STATS] Runtime: 350s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:52:32,772 - 
+[STATS] Runtime: 360s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:52:42,792 - 
+[STATS] Runtime: 370s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:52:52,830 - 
+[STATS] Runtime: 380s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:53:02,844 - 
+[STATS] Runtime: 390s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:53:12,841 - 
+[STATS] Runtime: 400s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:53:22,856 - 
+[STATS] Runtime: 410s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:53:32,880 - 
+[STATS] Runtime: 420s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:53:42,889 - 
+[STATS] Runtime: 430s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:53:52,907 - 
+[STATS] Runtime: 440s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:54:02,927 - 
+[STATS] Runtime: 450s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:54:12,940 - 
+[STATS] Runtime: 460s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:54:22,969 - 
+[STATS] Runtime: 470s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:54:32,980 - 
+[STATS] Runtime: 480s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:54:43,003 - 
+[STATS] Runtime: 490s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:54:53,020 - 
+[STATS] Runtime: 500s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:55:03,037 - 
+[STATS] Runtime: 510s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:55:13,054 - 
+[STATS] Runtime: 520s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:55:23,073 - 
+[STATS] Runtime: 530s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:55:33,091 - 
+[STATS] Runtime: 540s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:55:43,127 - 
+[STATS] Runtime: 550s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:55:53,141 - 
+[STATS] Runtime: 560s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:56:03,166 - 
+[STATS] Runtime: 571s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:56:13,172 - 
+[STATS] Runtime: 581s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:56:23,180 - 
+[STATS] Runtime: 591s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:56:33,197 - 
+[STATS] Runtime: 601s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:56:43,221 - 
+[STATS] Runtime: 611s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:56:53,241 - 
+[STATS] Runtime: 621s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:57:03,273 - 
+[STATS] Runtime: 631s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:57:13,275 - 
+[STATS] Runtime: 641s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:57:23,291 - 
+[STATS] Runtime: 651s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:57:33,306 - 
+[STATS] Runtime: 661s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:57:43,340 - 
+[STATS] Runtime: 671s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:57:53,341 - 
+[STATS] Runtime: 681s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:58:03,349 - 
+[STATS] Runtime: 691s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:58:13,366 - 
+[STATS] Runtime: 701s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:58:23,388 - 
+[STATS] Runtime: 711s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:58:33,407 - 
+[STATS] Runtime: 721s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:58:43,437 - 
+[STATS] Runtime: 731s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:58:53,445 - 
+[STATS] Runtime: 741s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:59:03,477 - 
+[STATS] Runtime: 751s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:59:13,470 - 
+[STATS] Runtime: 761s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:59:23,488 - 
+[STATS] Runtime: 771s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:59:33,501 - 
+[STATS] Runtime: 781s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:59:43,512 - 
+[STATS] Runtime: 791s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 21:59:53,542 - 
+[STATS] Runtime: 801s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:00:03,558 - 
+[STATS] Runtime: 811s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:00:13,579 - 
+[STATS] Runtime: 821s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:00:23,589 - 
+[STATS] Runtime: 831s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:00:33,606 - 
+[STATS] Runtime: 841s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:00:43,627 - 
+[STATS] Runtime: 851s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:00:53,646 - 
+[STATS] Runtime: 861s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:01:03,681 - 
+[STATS] Runtime: 871s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:01:13,677 - 
+[STATS] Runtime: 881s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:01:23,716 - 
+[STATS] Runtime: 891s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:01:33,711 - 
+[STATS] Runtime: 901s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:01:43,743 - 
+[STATS] Runtime: 911s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:01:53,758 - 
+[STATS] Runtime: 921s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:02:03,782 - 
+[STATS] Runtime: 931s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:02:13,802 - 
+[STATS] Runtime: 941s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:02:23,796 - 
+[STATS] Runtime: 951s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:02:33,813 - 
+[STATS] Runtime: 961s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:02:43,843 - 
+[STATS] Runtime: 971s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:02:53,865 - 
+[STATS] Runtime: 981s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:03:03,879 - 
+[STATS] Runtime: 991s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:03:13,887 - 
+[STATS] Runtime: 1001s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:03:23,899 - 
+[STATS] Runtime: 1011s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:03:33,925 - 
+[STATS] Runtime: 1021s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:03:43,952 - 
+[STATS] Runtime: 1031s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:03:53,945 - 
+[STATS] Runtime: 1041s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:04:03,963 - 
+[STATS] Runtime: 1051s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:04:13,979 - 
+[STATS] Runtime: 1061s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:04:23,994 - 
+[STATS] Runtime: 1071s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:04:34,013 - 
+[STATS] Runtime: 1081s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:04:44,037 - 
+[STATS] Runtime: 1091s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:04:54,055 - 
+[STATS] Runtime: 1101s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:05:04,083 - 
+[STATS] Runtime: 1111s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:05:14,077 - 
+[STATS] Runtime: 1121s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:05:24,097 - 
+[STATS] Runtime: 1131s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:05:34,119 - 
+[STATS] Runtime: 1141s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:05:44,134 - 
+[STATS] Runtime: 1151s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:05:54,155 - 
+[STATS] Runtime: 1162s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:06:04,163 - 
+[STATS] Runtime: 1172s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:06:14,190 - 
+[STATS] Runtime: 1182s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:06:24,196 - 
+[STATS] Runtime: 1192s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:06:34,236 - 
+[STATS] Runtime: 1202s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:06:44,225 - 
+[STATS] Runtime: 1212s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:06:54,265 - 
+[STATS] Runtime: 1222s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:07:04,277 - 
+[STATS] Runtime: 1232s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:07:14,277 - 
+[STATS] Runtime: 1242s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:07:24,309 - 
+[STATS] Runtime: 1252s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:07:34,308 - 
+[STATS] Runtime: 1262s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:07:44,351 - 
+[STATS] Runtime: 1272s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:07:54,340 - 
+[STATS] Runtime: 1282s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:08:04,356 - 
+[STATS] Runtime: 1292s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:08:14,371 - 
+[STATS] Runtime: 1302s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:08:24,391 - 
+[STATS] Runtime: 1312s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:08:34,408 - 
+[STATS] Runtime: 1322s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:08:44,425 - 
+[STATS] Runtime: 1332s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:08:54,445 - 
+[STATS] Runtime: 1342s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:09:04,463 - 
+[STATS] Runtime: 1352s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:09:14,476 - 
+[STATS] Runtime: 1362s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:09:24,498 - 
+[STATS] Runtime: 1372s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:09:34,513 - 
+[STATS] Runtime: 1382s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:09:44,531 - 
+[STATS] Runtime: 1392s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:09:54,564 - 
+[STATS] Runtime: 1402s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:10:04,565 - 
+[STATS] Runtime: 1412s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:10:14,581 - 
+[STATS] Runtime: 1422s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:10:24,597 - 
+[STATS] Runtime: 1432s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:10:34,618 - 
+[STATS] Runtime: 1442s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:10:44,642 - 
+[STATS] Runtime: 1452s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:10:54,657 - 
+[STATS] Runtime: 1462s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:11:04,694 - 
+[STATS] Runtime: 1472s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:11:14,700 - 
+[STATS] Runtime: 1482s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:11:24,736 - 
+[STATS] Runtime: 1492s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:11:34,750 - 
+[STATS] Runtime: 1502s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:11:44,758 - 
+[STATS] Runtime: 1512s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:11:54,775 - 
+[STATS] Runtime: 1522s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:12:04,792 - 
+[STATS] Runtime: 1532s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:12:14,799 - 
+[STATS] Runtime: 1542s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:12:24,823 - 
+[STATS] Runtime: 1552s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:12:34,841 - 
+[STATS] Runtime: 1562s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:12:44,848 - 
+[STATS] Runtime: 1572s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:12:54,867 - 
+[STATS] Runtime: 1582s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:13:04,892 - 
+[STATS] Runtime: 1592s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:13:14,905 - 
+[STATS] Runtime: 1602s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:13:24,916 - 
+[STATS] Runtime: 1612s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:13:34,945 - 
+[STATS] Runtime: 1622s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:13:44,955 - 
+[STATS] Runtime: 1632s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:13:54,970 - 
+[STATS] Runtime: 1642s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:14:04,985 - 
+[STATS] Runtime: 1652s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:14:15,000 - 
+[STATS] Runtime: 1662s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:14:25,018 - 
+[STATS] Runtime: 1672s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:14:35,032 - 
+[STATS] Runtime: 1682s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:14:45,045 - 
+[STATS] Runtime: 1692s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:14:55,064 - 
+[STATS] Runtime: 1702s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:15:05,077 - 
+[STATS] Runtime: 1712s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:15:15,101 - 
+[STATS] Runtime: 1722s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:15:25,115 - 
+[STATS] Runtime: 1732s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:15:35,140 - 
+[STATS] Runtime: 1742s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:15:45,176 - 
+[STATS] Runtime: 1753s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:15:55,183 - 
+[STATS] Runtime: 1763s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:16:05,198 - 
+[STATS] Runtime: 1773s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:16:15,202 - 
+[STATS] Runtime: 1783s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:16:25,220 - 
+[STATS] Runtime: 1793s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:16:35,239 - 
+[STATS] Runtime: 1803s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:16:45,263 - 
+[STATS] Runtime: 1813s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:16:55,277 - 
+[STATS] Runtime: 1823s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:17:05,286 - 
+[STATS] Runtime: 1833s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:17:15,305 - 
+[STATS] Runtime: 1843s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:17:25,327 - 
+[STATS] Runtime: 1853s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:17:35,347 - 
+[STATS] Runtime: 1863s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:17:45,360 - 
+[STATS] Runtime: 1873s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:17:55,395 - 
+[STATS] Runtime: 1883s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:18:05,390 - 
+[STATS] Runtime: 1893s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:18:15,419 - 
+[STATS] Runtime: 1903s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:18:25,425 - 
+[STATS] Runtime: 1913s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:18:35,461 - 
+[STATS] Runtime: 1923s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:18:45,465 - 
+[STATS] Runtime: 1933s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:18:55,506 - 
+[STATS] Runtime: 1943s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:19:05,498 - 
+[STATS] Runtime: 1953s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:19:15,517 - 
+[STATS] Runtime: 1963s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:19:25,542 - 
+[STATS] Runtime: 1973s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:19:35,548 - 
+[STATS] Runtime: 1983s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:19:45,568 - 
+[STATS] Runtime: 1993s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:19:55,594 - 
+[STATS] Runtime: 2003s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:20:05,605 - 
+[STATS] Runtime: 2013s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:20:15,624 - 
+[STATS] Runtime: 2023s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:20:25,636 - 
+[STATS] Runtime: 2033s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:20:35,654 - 
+[STATS] Runtime: 2043s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:20:45,681 - 
+[STATS] Runtime: 2053s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:20:55,690 - 
+[STATS] Runtime: 2063s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:21:05,712 - 
+[STATS] Runtime: 2073s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:21:15,726 - 
+[STATS] Runtime: 2083s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:21:25,740 - 
+[STATS] Runtime: 2093s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:21:35,771 - 
+[STATS] Runtime: 2103s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:21:45,783 - 
+[STATS] Runtime: 2113s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:21:55,819 - 
+[STATS] Runtime: 2123s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:22:05,814 - 
+[STATS] Runtime: 2133s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:22:15,841 - 
+[STATS] Runtime: 2143s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:22:25,851 - 
+[STATS] Runtime: 2153s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:22:35,871 - 
+[STATS] Runtime: 2163s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:22:45,890 - 
+[STATS] Runtime: 2173s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:22:55,903 - 
+[STATS] Runtime: 2183s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:23:05,930 - 
+[STATS] Runtime: 2193s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:23:15,946 - 
+[STATS] Runtime: 2203s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:23:25,963 - 
+[STATS] Runtime: 2213s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:23:36,000 - 
+[STATS] Runtime: 2223s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:23:45,997 - 
+[STATS] Runtime: 2233s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:23:56,027 - 
+[STATS] Runtime: 2243s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:24:06,038 - 
+[STATS] Runtime: 2253s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:24:16,046 - 
+[STATS] Runtime: 2263s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:24:26,064 - 
+[STATS] Runtime: 2273s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:24:36,075 - 
+[STATS] Runtime: 2283s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:24:46,108 - 
+[STATS] Runtime: 2293s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:24:56,109 - 
+[STATS] Runtime: 2303s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:25:06,132 - 
+[STATS] Runtime: 2313s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:25:16,157 - 
+[STATS] Runtime: 2324s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:25:26,165 - 
+[STATS] Runtime: 2334s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:25:36,185 - 
+[STATS] Runtime: 2344s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:25:46,202 - 
+[STATS] Runtime: 2354s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:25:56,215 - 
+[STATS] Runtime: 2364s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:26:06,239 - 
+[STATS] Runtime: 2374s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:26:16,255 - 
+[STATS] Runtime: 2384s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:26:26,267 - 
+[STATS] Runtime: 2394s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:26:36,285 - 
+[STATS] Runtime: 2404s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:26:46,298 - 
+[STATS] Runtime: 2414s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:26:56,316 - 
+[STATS] Runtime: 2424s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:27:06,341 - 
+[STATS] Runtime: 2434s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:27:16,357 - 
+[STATS] Runtime: 2444s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:27:26,369 - 
+[STATS] Runtime: 2454s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:27:36,393 - 
+[STATS] Runtime: 2464s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:27:46,413 - 
+[STATS] Runtime: 2474s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:27:56,428 - 
+[STATS] Runtime: 2484s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:28:06,444 - 
+[STATS] Runtime: 2494s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:28:16,463 - 
+[STATS] Runtime: 2504s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:28:26,476 - 
+[STATS] Runtime: 2514s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:28:36,496 - 
+[STATS] Runtime: 2524s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:28:46,516 - 
+[STATS] Runtime: 2534s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:28:56,539 - 
+[STATS] Runtime: 2544s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:29:06,582 - 
+[STATS] Runtime: 2554s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:29:16,578 - 
+[STATS] Runtime: 2564s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:29:26,601 - 
+[STATS] Runtime: 2574s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:29:36,624 - 
+[STATS] Runtime: 2584s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:29:46,649 - 
+[STATS] Runtime: 2594s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:29:56,665 - 
+[STATS] Runtime: 2604s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:30:06,681 - 
+[STATS] Runtime: 2614s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:30:16,700 - 
+[STATS] Runtime: 2624s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:30:26,712 - 
+[STATS] Runtime: 2634s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:30:36,738 - 
+[STATS] Runtime: 2644s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:30:46,750 - 
+[STATS] Runtime: 2654s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:30:56,759 - 
+[STATS] Runtime: 2664s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:31:06,788 - 
+[STATS] Runtime: 2674s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:31:16,804 - 
+[STATS] Runtime: 2684s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:31:26,817 - 
+[STATS] Runtime: 2694s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:31:36,830 - 
+[STATS] Runtime: 2704s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:31:46,854 - 
+[STATS] Runtime: 2714s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:31:56,878 - 
+[STATS] Runtime: 2724s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:32:06,884 - 
+[STATS] Runtime: 2734s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:32:16,893 - 
+[STATS] Runtime: 2744s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:32:26,913 - 
+[STATS] Runtime: 2754s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:32:36,932 - 
+[STATS] Runtime: 2764s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:32:46,951 - 
+[STATS] Runtime: 2774s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:32:56,966 - 
+[STATS] Runtime: 2784s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:33:06,980 - 
+[STATS] Runtime: 2794s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:33:16,989 - 
+[STATS] Runtime: 2804s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:33:27,007 - 
+[STATS] Runtime: 2814s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:33:37,024 - 
+[STATS] Runtime: 2824s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:33:47,041 - 
+[STATS] Runtime: 2834s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:33:57,055 - 
+[STATS] Runtime: 2844s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:34:07,077 - 
+[STATS] Runtime: 2854s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:34:17,090 - 
+[STATS] Runtime: 2864s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:34:27,109 - 
+[STATS] Runtime: 2874s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:34:37,125 - 
+[STATS] Runtime: 2884s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:34:47,150 - 
+[STATS] Runtime: 2895s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:34:57,177 - 
+[STATS] Runtime: 2905s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:35:07,183 - 
+[STATS] Runtime: 2915s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:35:17,213 - 
+[STATS] Runtime: 2925s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:35:27,217 - 
+[STATS] Runtime: 2935s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:35:37,228 - 
+[STATS] Runtime: 2945s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:35:47,251 - 
+[STATS] Runtime: 2955s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:35:57,258 - 
+[STATS] Runtime: 2965s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:36:07,277 - 
+[STATS] Runtime: 2975s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:36:17,287 - 
+[STATS] Runtime: 2985s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:36:27,307 - 
+[STATS] Runtime: 2995s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:36:37,321 - 
+[STATS] Runtime: 3005s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:36:47,343 - 
+[STATS] Runtime: 3015s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:36:57,353 - 
+[STATS] Runtime: 3025s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:37:07,374 - 
+[STATS] Runtime: 3035s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:37:17,388 - 
+[STATS] Runtime: 3045s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:37:27,407 - 
+[STATS] Runtime: 3055s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:37:37,419 - 
+[STATS] Runtime: 3065s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:37:47,437 - 
+[STATS] Runtime: 3075s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:37:57,451 - 
+[STATS] Runtime: 3085s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:38:07,467 - 
+[STATS] Runtime: 3095s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:38:17,483 - 
+[STATS] Runtime: 3105s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:38:27,503 - 
+[STATS] Runtime: 3115s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:38:37,516 - 
+[STATS] Runtime: 3125s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:38:47,541 - 
+[STATS] Runtime: 3135s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:38:57,549 - 
+[STATS] Runtime: 3145s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:39:07,568 - 
+[STATS] Runtime: 3155s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:39:17,579 - 
+[STATS] Runtime: 3165s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:39:27,594 - 
+[STATS] Runtime: 3175s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:39:37,606 - 
+[STATS] Runtime: 3185s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:39:47,624 - 
+[STATS] Runtime: 3195s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:39:57,637 - 
+[STATS] Runtime: 3205s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:40:07,653 - 
+[STATS] Runtime: 3215s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:40:17,667 - 
+[STATS] Runtime: 3225s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:40:27,684 - 
+[STATS] Runtime: 3235s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:40:37,691 - 
+[STATS] Runtime: 3245s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:40:47,712 - 
+[STATS] Runtime: 3255s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:40:57,722 - 
+[STATS] Runtime: 3265s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:41:07,739 - 
+[STATS] Runtime: 3275s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:41:17,754 - 
+[STATS] Runtime: 3285s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:41:27,768 - 
+[STATS] Runtime: 3295s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:41:37,785 - 
+[STATS] Runtime: 3305s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:41:47,809 - 
+[STATS] Runtime: 3315s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:41:57,817 - 
+[STATS] Runtime: 3325s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:42:07,842 - 
+[STATS] Runtime: 3335s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:42:17,852 - 
+[STATS] Runtime: 3345s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:42:27,870 - 
+[STATS] Runtime: 3355s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:42:37,882 - 
+[STATS] Runtime: 3365s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:42:47,904 - 
+[STATS] Runtime: 3375s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:42:57,912 - 
+[STATS] Runtime: 3385s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:43:07,925 - 
+[STATS] Runtime: 3395s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:43:17,940 - 
+[STATS] Runtime: 3405s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:43:27,955 - 
+[STATS] Runtime: 3415s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:43:37,967 - 
+[STATS] Runtime: 3425s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:43:47,980 - 
+[STATS] Runtime: 3435s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:43:58,000 - 
+[STATS] Runtime: 3445s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:44:08,013 - 
+[STATS] Runtime: 3455s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:44:18,050 - 
+[STATS] Runtime: 3465s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:44:28,045 - 
+[STATS] Runtime: 3475s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:44:38,062 - 
+[STATS] Runtime: 3485s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:44:48,080 - 
+[STATS] Runtime: 3495s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:44:58,093 - 
+[STATS] Runtime: 3505s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:45:08,110 - 
+[STATS] Runtime: 3515s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:45:18,124 - 
+[STATS] Runtime: 3525s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:45:28,138 - 
+[STATS] Runtime: 3535s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:45:38,156 - 
+[STATS] Runtime: 3546s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:45:48,172 - 
+[STATS] Runtime: 3556s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:45:58,184 - 
+[STATS] Runtime: 3566s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:46:08,197 - 
+[STATS] Runtime: 3576s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:46:18,215 - 
+[STATS] Runtime: 3586s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:46:28,229 - 
+[STATS] Runtime: 3596s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:46:38,245 - 
+[STATS] Runtime: 3606s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:46:48,264 - 
+[STATS] Runtime: 3616s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:46:58,287 - 
+[STATS] Runtime: 3626s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:47:08,295 - 
+[STATS] Runtime: 3636s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:47:18,311 - 
+[STATS] Runtime: 3646s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:47:28,330 - 
+[STATS] Runtime: 3656s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:47:38,345 - 
+[STATS] Runtime: 3666s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:47:48,362 - 
+[STATS] Runtime: 3676s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:47:58,379 - 
+[STATS] Runtime: 3686s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:48:08,396 - 
+[STATS] Runtime: 3696s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:48:18,413 - 
+[STATS] Runtime: 3706s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:48:28,424 - 
+[STATS] Runtime: 3716s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:48:38,446 - 
+[STATS] Runtime: 3726s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:48:48,461 - 
+[STATS] Runtime: 3736s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:48:58,479 - 
+[STATS] Runtime: 3746s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:49:08,497 - 
+[STATS] Runtime: 3756s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:49:18,521 - 
+[STATS] Runtime: 3766s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:49:28,531 - 
+[STATS] Runtime: 3776s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:49:38,555 - 
+[STATS] Runtime: 3786s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:49:48,565 - 
+[STATS] Runtime: 3796s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:49:58,582 - 
+[STATS] Runtime: 3806s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:50:08,598 - 
+[STATS] Runtime: 3816s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:50:18,617 - 
+[STATS] Runtime: 3826s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:50:28,635 - 
+[STATS] Runtime: 3836s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:50:38,649 - 
+[STATS] Runtime: 3846s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:50:48,664 - 
+[STATS] Runtime: 3856s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:50:58,683 - 
+[STATS] Runtime: 3866s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:51:08,699 - 
+[STATS] Runtime: 3876s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:51:18,722 - 
+[STATS] Runtime: 3886s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:51:28,736 - 
+[STATS] Runtime: 3896s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:51:38,755 - 
+[STATS] Runtime: 3906s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:51:48,763 - 
+[STATS] Runtime: 3916s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:51:58,781 - 
+[STATS] Runtime: 3926s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:52:08,791 - 
+[STATS] Runtime: 3936s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:52:18,811 - 
+[STATS] Runtime: 3946s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:52:28,825 - 
+[STATS] Runtime: 3956s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:52:38,846 - 
+[STATS] Runtime: 3966s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:52:48,859 - 
+[STATS] Runtime: 3976s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:52:58,879 - 
+[STATS] Runtime: 3986s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:53:08,889 - 
+[STATS] Runtime: 3996s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:53:18,910 - 
+[STATS] Runtime: 4006s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:53:28,925 - 
+[STATS] Runtime: 4016s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:53:38,942 - 
+[STATS] Runtime: 4026s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:53:48,955 - 
+[STATS] Runtime: 4036s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:53:58,977 - 
+[STATS] Runtime: 4046s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:54:08,986 - 
+[STATS] Runtime: 4056s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:54:19,009 - 
+[STATS] Runtime: 4066s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:54:29,017 - 
+[STATS] Runtime: 4076s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:54:39,035 - 
+[STATS] Runtime: 4086s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:54:49,055 - 
+[STATS] Runtime: 4096s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:54:59,068 - 
+[STATS] Runtime: 4106s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:55:09,084 - 
+[STATS] Runtime: 4116s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:55:19,099 - 
+[STATS] Runtime: 4126s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:55:29,117 - 
+[STATS] Runtime: 4136s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:55:39,138 - 
+[STATS] Runtime: 4146s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:55:49,154 - 
+[STATS] Runtime: 4157s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:55:59,176 - 
+[STATS] Runtime: 4167s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:56:09,188 - 
+[STATS] Runtime: 4177s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:56:19,203 - 
+[STATS] Runtime: 4187s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:56:29,222 - 
+[STATS] Runtime: 4197s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:56:39,238 - 
+[STATS] Runtime: 4207s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:56:49,252 - 
+[STATS] Runtime: 4217s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:56:59,266 - 
+[STATS] Runtime: 4227s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:57:09,283 - 
+[STATS] Runtime: 4237s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:57:19,298 - 
+[STATS] Runtime: 4247s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:57:29,314 - 
+[STATS] Runtime: 4257s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:57:39,336 - 
+[STATS] Runtime: 4267s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:57:49,371 - 
+[STATS] Runtime: 4277s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:57:59,365 - 
+[STATS] Runtime: 4287s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:58:09,381 - 
+[STATS] Runtime: 4297s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:58:19,398 - 
+[STATS] Runtime: 4307s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:58:29,412 - 
+[STATS] Runtime: 4317s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:58:39,431 - 
+[STATS] Runtime: 4327s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:58:49,447 - 
+[STATS] Runtime: 4337s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:58:59,466 - 
+[STATS] Runtime: 4347s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:59:09,471 - 
+[STATS] Runtime: 4357s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:59:19,494 - 
+[STATS] Runtime: 4367s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:59:29,502 - 
+[STATS] Runtime: 4377s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:59:39,525 - 
+[STATS] Runtime: 4387s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:59:49,534 - 
+[STATS] Runtime: 4397s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 22:59:59,555 - 
+[STATS] Runtime: 4407s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:00:09,568 - 
+[STATS] Runtime: 4417s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:00:19,607 - 
+[STATS] Runtime: 4427s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:00:29,597 - 
+[STATS] Runtime: 4437s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:00:39,614 - 
+[STATS] Runtime: 4447s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:00:49,630 - 
+[STATS] Runtime: 4457s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:00:59,645 - 
+[STATS] Runtime: 4467s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:01:09,657 - 
+[STATS] Runtime: 4477s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:01:19,674 - 
+[STATS] Runtime: 4487s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:01:29,688 - 
+[STATS] Runtime: 4497s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:01:39,734 - 
+[STATS] Runtime: 4507s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:01:49,720 - 
+[STATS] Runtime: 4517s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:01:59,743 - 
+[STATS] Runtime: 4527s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:02:09,766 - 
+[STATS] Runtime: 4537s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:02:19,772 - 
+[STATS] Runtime: 4547s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:02:29,786 - 
+[STATS] Runtime: 4557s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:02:39,808 - 
+[STATS] Runtime: 4567s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:02:49,821 - 
+[STATS] Runtime: 4577s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:02:59,844 - 
+[STATS] Runtime: 4587s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:03:09,872 - 
+[STATS] Runtime: 4597s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:03:19,872 - 
+[STATS] Runtime: 4607s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:03:29,878 - 
+[STATS] Runtime: 4617s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:03:39,896 - 
+[STATS] Runtime: 4627s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:03:49,907 - 
+[STATS] Runtime: 4637s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:03:59,926 - 
+[STATS] Runtime: 4647s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:04:09,939 - 
+[STATS] Runtime: 4657s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:04:19,957 - 
+[STATS] Runtime: 4667s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:04:29,981 - 
+[STATS] Runtime: 4677s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:04:39,991 - 
+[STATS] Runtime: 4687s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:04:50,022 - 
+[STATS] Runtime: 4697s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:05:00,027 - 
+[STATS] Runtime: 4707s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:05:10,044 - 
+[STATS] Runtime: 4717s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:05:20,055 - 
+[STATS] Runtime: 4727s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:05:30,074 - 
+[STATS] Runtime: 4737s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:05:40,085 - 
+[STATS] Runtime: 4747s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:05:50,101 - 
+[STATS] Runtime: 4757s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:06:00,117 - 
+[STATS] Runtime: 4767s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:06:10,133 - 
+[STATS] Runtime: 4777s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:06:20,149 - 
+[STATS] Runtime: 4788s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:06:30,168 - 
+[STATS] Runtime: 4798s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:06:40,177 - 
+[STATS] Runtime: 4808s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:06:50,193 - 
+[STATS] Runtime: 4818s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:07:00,206 - 
+[STATS] Runtime: 4828s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:07:10,223 - 
+[STATS] Runtime: 4838s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:07:20,238 - 
+[STATS] Runtime: 4848s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:07:30,260 - 
+[STATS] Runtime: 4858s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:07:40,269 - 
+[STATS] Runtime: 4868s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:07:50,283 - 
+[STATS] Runtime: 4878s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:08:00,296 - 
+[STATS] Runtime: 4888s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:08:10,314 - 
+[STATS] Runtime: 4898s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:08:20,331 - 
+[STATS] Runtime: 4908s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:08:30,346 - 
+[STATS] Runtime: 4918s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:08:40,362 - 
+[STATS] Runtime: 4928s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:08:50,374 - 
+[STATS] Runtime: 4938s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:09:00,394 - 
+[STATS] Runtime: 4948s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:09:10,413 - 
+[STATS] Runtime: 4958s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:09:20,421 - 
+[STATS] Runtime: 4968s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:09:30,440 - 
+[STATS] Runtime: 4978s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:09:40,460 - 
+[STATS] Runtime: 4988s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:09:50,476 - 
+[STATS] Runtime: 4998s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:10:00,497 - 
+[STATS] Runtime: 5008s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:10:10,506 - 
+[STATS] Runtime: 5018s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:10:20,522 - 
+[STATS] Runtime: 5028s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:10:30,539 - 
+[STATS] Runtime: 5038s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:10:40,558 - 
+[STATS] Runtime: 5048s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:10:50,575 - 
+[STATS] Runtime: 5058s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:11:00,586 - 
+[STATS] Runtime: 5068s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:11:10,606 - 
+[STATS] Runtime: 5078s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:11:20,618 - 
+[STATS] Runtime: 5088s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:11:30,650 - 
+[STATS] Runtime: 5098s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:11:40,647 - 
+[STATS] Runtime: 5108s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:11:50,665 - 
+[STATS] Runtime: 5118s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:12:00,676 - 
+[STATS] Runtime: 5128s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:12:10,694 - 
+[STATS] Runtime: 5138s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:12:20,710 - 
+[STATS] Runtime: 5148s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:12:30,726 - 
+[STATS] Runtime: 5158s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:12:40,739 - 
+[STATS] Runtime: 5168s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:12:50,756 - 
+[STATS] Runtime: 5178s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:13:00,770 - 
+[STATS] Runtime: 5188s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:13:10,793 - 
+[STATS] Runtime: 5198s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:13:20,808 - 
+[STATS] Runtime: 5208s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:13:30,850 - 
+[STATS] Runtime: 5218s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:13:40,845 - 
+[STATS] Runtime: 5228s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:13:50,861 - 
+[STATS] Runtime: 5238s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:14:00,870 - 
+[STATS] Runtime: 5248s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:14:10,889 - 
+[STATS] Runtime: 5258s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:14:20,905 - 
+[STATS] Runtime: 5268s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:14:30,923 - 
+[STATS] Runtime: 5278s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:14:40,955 - 
+[STATS] Runtime: 5288s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:14:50,957 - 
+[STATS] Runtime: 5298s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:15:00,966 - 
+[STATS] Runtime: 5308s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:15:10,986 - 
+[STATS] Runtime: 5318s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:15:20,995 - 
+[STATS] Runtime: 5328s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:15:31,018 - 
+[STATS] Runtime: 5338s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:15:41,028 - 
+[STATS] Runtime: 5348s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:15:51,047 - 
+[STATS] Runtime: 5358s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:16:01,062 - 
+[STATS] Runtime: 5368s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:16:11,079 - 
+[STATS] Runtime: 5378s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:16:21,094 - 
+[STATS] Runtime: 5388s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:16:31,113 - 
+[STATS] Runtime: 5398s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:16:41,127 - 
+[STATS] Runtime: 5408s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:16:51,145 - 
+[STATS] Runtime: 5418s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:17:01,155 - 
+[STATS] Runtime: 5429s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:17:11,175 - 
+[STATS] Runtime: 5439s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:17:21,185 - 
+[STATS] Runtime: 5449s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:17:31,200 - 
+[STATS] Runtime: 5459s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:17:41,215 - 
+[STATS] Runtime: 5469s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:17:51,237 - 
+[STATS] Runtime: 5479s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:18:01,252 - 
+[STATS] Runtime: 5489s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:18:11,275 - 
+[STATS] Runtime: 5499s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:18:21,279 - 
+[STATS] Runtime: 5509s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:18:31,302 - 
+[STATS] Runtime: 5519s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:18:41,311 - 
+[STATS] Runtime: 5529s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:18:51,326 - 
+[STATS] Runtime: 5539s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:19:01,349 - 
+[STATS] Runtime: 5549s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:19:11,362 - 
+[STATS] Runtime: 5559s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:19:21,381 - 
+[STATS] Runtime: 5569s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:19:31,395 - 
+[STATS] Runtime: 5579s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:19:41,414 - 
+[STATS] Runtime: 5589s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:19:51,433 - 
+[STATS] Runtime: 5599s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:20:01,449 - 
+[STATS] Runtime: 5609s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:20:11,467 - 
+[STATS] Runtime: 5619s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:20:21,480 - 
+[STATS] Runtime: 5629s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:20:31,500 - 
+[STATS] Runtime: 5639s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:20:41,516 - 
+[STATS] Runtime: 5649s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:20:51,532 - 
+[STATS] Runtime: 5659s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:21:01,541 - 
+[STATS] Runtime: 5669s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:21:11,560 - 
+[STATS] Runtime: 5679s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:21:21,571 - 
+[STATS] Runtime: 5689s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:21:31,592 - 
+[STATS] Runtime: 5699s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:21:41,608 - 
+[STATS] Runtime: 5709s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:21:51,649 - 
+[STATS] Runtime: 5719s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:22:01,641 - 
+[STATS] Runtime: 5729s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:22:11,656 - 
+[STATS] Runtime: 5739s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:22:21,670 - 
+[STATS] Runtime: 5749s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:22:31,691 - 
+[STATS] Runtime: 5759s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:22:41,705 - 
+[STATS] Runtime: 5769s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:22:51,721 - 
+[STATS] Runtime: 5779s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:23:01,735 - 
+[STATS] Runtime: 5789s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:23:11,749 - 
+[STATS] Runtime: 5799s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:23:21,766 - 
+[STATS] Runtime: 5809s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:23:31,781 - 
+[STATS] Runtime: 5819s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:23:41,799 - 
+[STATS] Runtime: 5829s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:23:51,821 - 
+[STATS] Runtime: 5839s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:24:01,836 - 
+[STATS] Runtime: 5849s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:24:11,857 - 
+[STATS] Runtime: 5859s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:24:21,868 - 
+[STATS] Runtime: 5869s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:24:31,887 - 
+[STATS] Runtime: 5879s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:24:41,901 - 
+[STATS] Runtime: 5889s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:24:51,941 - 
+[STATS] Runtime: 5899s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:25:01,935 - 
+[STATS] Runtime: 5909s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:25:11,962 - 
+[STATS] Runtime: 5919s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:25:21,965 - 
+[STATS] Runtime: 5929s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:25:31,992 - 
+[STATS] Runtime: 5939s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:25:41,999 - 
+[STATS] Runtime: 5949s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:25:52,009 - 
+[STATS] Runtime: 5959s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:26:02,039 - 
+[STATS] Runtime: 5969s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:26:12,048 - 
+[STATS] Runtime: 5979s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:26:22,069 - 
+[STATS] Runtime: 5989s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:26:32,088 - 
+[STATS] Runtime: 5999s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:26:42,109 - 
+[STATS] Runtime: 6009s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:26:52,118 - 
+[STATS] Runtime: 6019s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:27:02,135 - 
+[STATS] Runtime: 6029s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:27:12,145 - 
+[STATS] Runtime: 6039s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:27:22,164 - 
+[STATS] Runtime: 6050s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:27:32,180 - 
+[STATS] Runtime: 6060s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:27:42,198 - 
+[STATS] Runtime: 6070s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:27:52,214 - 
+[STATS] Runtime: 6080s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:28:02,237 - 
+[STATS] Runtime: 6090s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:28:12,246 - 
+[STATS] Runtime: 6100s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:28:22,266 - 
+[STATS] Runtime: 6110s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:28:32,273 - 
+[STATS] Runtime: 6120s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:28:42,310 - 
+[STATS] Runtime: 6130s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:28:52,298 - 
+[STATS] Runtime: 6140s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:29:02,311 - 
+[STATS] Runtime: 6150s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:29:12,326 - 
+[STATS] Runtime: 6160s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:29:22,336 - 
+[STATS] Runtime: 6170s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:29:32,352 - 
+[STATS] Runtime: 6180s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:29:42,366 - 
+[STATS] Runtime: 6190s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:29:52,378 - 
+[STATS] Runtime: 6200s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:30:02,400 - 
+[STATS] Runtime: 6210s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:30:12,407 - 
+[STATS] Runtime: 6220s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:30:22,425 - 
+[STATS] Runtime: 6230s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:30:32,441 - 
+[STATS] Runtime: 6240s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:30:42,460 - 
+[STATS] Runtime: 6250s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:30:52,467 - 
+[STATS] Runtime: 6260s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:31:02,489 - 
+[STATS] Runtime: 6270s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:31:12,499 - 
+[STATS] Runtime: 6280s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:31:22,515 - 
+[STATS] Runtime: 6290s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:31:32,532 - 
+[STATS] Runtime: 6300s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:31:42,545 - 
+[STATS] Runtime: 6310s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:31:52,564 - 
+[STATS] Runtime: 6320s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:32:02,581 - 
+[STATS] Runtime: 6330s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:32:12,592 - 
+[STATS] Runtime: 6340s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:32:22,613 - 
+[STATS] Runtime: 6350s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:32:32,632 - 
+[STATS] Runtime: 6360s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:32:42,643 - 
+[STATS] Runtime: 6370s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:32:52,663 - 
+[STATS] Runtime: 6380s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:33:02,714 - 
+[STATS] Runtime: 6390s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:33:12,700 - 
+[STATS] Runtime: 6400s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:33:22,718 - 
+[STATS] Runtime: 6410s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:33:32,735 - 
+[STATS] Runtime: 6420s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:33:42,756 - 
+[STATS] Runtime: 6430s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:33:52,770 - 
+[STATS] Runtime: 6440s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:34:02,789 - 
+[STATS] Runtime: 6450s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:34:12,796 - 
+[STATS] Runtime: 6460s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:34:22,816 - 
+[STATS] Runtime: 6470s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:34:32,836 - 
+[STATS] Runtime: 6480s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:34:42,854 - 
+[STATS] Runtime: 6490s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:34:52,860 - 
+[STATS] Runtime: 6500s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:35:02,880 - 
+[STATS] Runtime: 6510s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:35:12,893 - 
+[STATS] Runtime: 6520s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:35:22,910 - 
+[STATS] Runtime: 6530s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:35:32,926 - 
+[STATS] Runtime: 6540s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:35:42,943 - 
+[STATS] Runtime: 6550s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:35:52,959 - 
+[STATS] Runtime: 6560s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:36:02,976 - 
+[STATS] Runtime: 6570s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:36:12,992 - 
+[STATS] Runtime: 6580s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:36:23,008 - 
+[STATS] Runtime: 6590s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:36:33,021 - 
+[STATS] Runtime: 6600s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:36:43,043 - 
+[STATS] Runtime: 6610s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:36:53,057 - 
+[STATS] Runtime: 6620s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:37:03,076 - 
+[STATS] Runtime: 6630s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:37:13,085 - 
+[STATS] Runtime: 6640s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:37:23,106 - 
+[STATS] Runtime: 6650s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:37:33,115 - 
+[STATS] Runtime: 6660s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:37:43,149 - 
+[STATS] Runtime: 6671s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:37:53,148 - 
+[STATS] Runtime: 6681s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:38:03,169 - 
+[STATS] Runtime: 6691s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:38:13,183 - 
+[STATS] Runtime: 6701s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:38:23,201 - 
+[STATS] Runtime: 6711s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:38:33,214 - 
+[STATS] Runtime: 6721s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:38:43,234 - 
+[STATS] Runtime: 6731s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:38:53,247 - 
+[STATS] Runtime: 6741s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:39:03,267 - 
+[STATS] Runtime: 6751s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:39:13,280 - 
+[STATS] Runtime: 6761s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:39:23,300 - 
+[STATS] Runtime: 6771s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:39:33,315 - 
+[STATS] Runtime: 6781s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:39:43,335 - 
+[STATS] Runtime: 6791s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:39:53,363 - 
+[STATS] Runtime: 6801s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:40:03,373 - 
+[STATS] Runtime: 6811s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:40:13,387 - 
+[STATS] Runtime: 6821s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:40:23,410 - 
+[STATS] Runtime: 6831s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:40:33,417 - 
+[STATS] Runtime: 6841s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:40:43,437 - 
+[STATS] Runtime: 6851s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:40:53,448 - 
+[STATS] Runtime: 6861s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:41:03,470 - 
+[STATS] Runtime: 6871s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:41:13,480 - 
+[STATS] Runtime: 6881s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:41:23,496 - 
+[STATS] Runtime: 6891s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:41:33,508 - 
+[STATS] Runtime: 6901s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:41:43,523 - 
+[STATS] Runtime: 6911s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:41:53,556 - 
+[STATS] Runtime: 6921s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:42:03,551 - 
+[STATS] Runtime: 6931s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:42:13,567 - 
+[STATS] Runtime: 6941s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:42:23,582 - 
+[STATS] Runtime: 6951s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:42:33,600 - 
+[STATS] Runtime: 6961s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:42:43,618 - 
+[STATS] Runtime: 6971s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:42:53,633 - 
+[STATS] Runtime: 6981s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:43:03,651 - 
+[STATS] Runtime: 6991s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:43:13,664 - 
+[STATS] Runtime: 7001s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:43:23,680 - 
+[STATS] Runtime: 7011s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:43:33,692 - 
+[STATS] Runtime: 7021s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:43:43,707 - 
+[STATS] Runtime: 7031s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:43:53,722 - 
+[STATS] Runtime: 7041s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:44:03,738 - 
+[STATS] Runtime: 7051s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:44:13,756 - 
+[STATS] Runtime: 7061s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:44:23,778 - 
+[STATS] Runtime: 7071s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:44:33,785 - 
+[STATS] Runtime: 7081s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:44:43,829 - 
+[STATS] Runtime: 7091s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:44:53,820 - 
+[STATS] Runtime: 7101s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:45:03,855 - 
+[STATS] Runtime: 7111s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:45:13,854 - 
+[STATS] Runtime: 7121s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:45:23,877 - 
+[STATS] Runtime: 7131s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:45:33,888 - 
+[STATS] Runtime: 7141s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:45:43,936 - 
+[STATS] Runtime: 7151s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:45:54,407 - 
+[STATS] Runtime: 7162s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:46:52,713 - 
+[STATS] Runtime: 7220s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:47:02,729 - 
+[STATS] Runtime: 7230s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:47:12,742 - 
+[STATS] Runtime: 7240s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:47:22,759 - 
+[STATS] Runtime: 7250s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:47:32,774 - 
+[STATS] Runtime: 7260s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:47:42,790 - 
+[STATS] Runtime: 7270s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:47:52,805 - 
+[STATS] Runtime: 7280s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:48:02,816 - 
+[STATS] Runtime: 7290s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:48:12,830 - 
+[STATS] Runtime: 7300s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:48:22,852 - 
+[STATS] Runtime: 7310s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:48:32,867 - 
+[STATS] Runtime: 7320s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:48:42,888 - 
+[STATS] Runtime: 7330s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:48:52,898 - 
+[STATS] Runtime: 7340s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:49:02,917 - 
+[STATS] Runtime: 7350s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:49:12,932 - 
+[STATS] Runtime: 7360s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:49:22,960 - 
+[STATS] Runtime: 7370s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:49:32,963 - 
+[STATS] Runtime: 7380s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:49:42,980 - 
+[STATS] Runtime: 7390s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:49:52,997 - 
+[STATS] Runtime: 7400s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:50:03,013 - 
+[STATS] Runtime: 7410s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:50:13,028 - 
+[STATS] Runtime: 7420s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:50:23,066 - 
+[STATS] Runtime: 7430s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:50:33,054 - 
+[STATS] Runtime: 7440s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:50:43,076 - 
+[STATS] Runtime: 7450s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:50:53,084 - 
+[STATS] Runtime: 7460s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:51:03,103 - 
+[STATS] Runtime: 7470s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:51:13,115 - 
+[STATS] Runtime: 7480s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:51:23,146 - 
+[STATS] Runtime: 7490s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:51:33,145 - 
+[STATS] Runtime: 7500s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:51:43,166 - 
+[STATS] Runtime: 7511s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:51:53,175 - 
+[STATS] Runtime: 7521s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:52:03,728 - 
+[STATS] Runtime: 7531s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:52:13,737 - 
+[STATS] Runtime: 7541s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:52:23,754 - 
+[STATS] Runtime: 7551s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:52:33,773 - 
+[STATS] Runtime: 7561s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:52:43,815 - 
+[STATS] Runtime: 7571s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:52:53,803 - 
+[STATS] Runtime: 7581s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:53:03,845 - 
+[STATS] Runtime: 7591s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:53:13,848 - 
+[STATS] Runtime: 7601s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:53:23,851 - 
+[STATS] Runtime: 7611s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:53:33,864 - 
+[STATS] Runtime: 7621s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:53:43,885 - 
+[STATS] Runtime: 7631s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:53:53,898 - 
+[STATS] Runtime: 7641s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:54:03,918 - 
+[STATS] Runtime: 7651s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:54:13,934 - 
+[STATS] Runtime: 7661s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:54:23,953 - 
+[STATS] Runtime: 7671s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:54:33,963 - 
+[STATS] Runtime: 7681s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:54:43,984 - 
+[STATS] Runtime: 7691s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:54:53,991 - 
+[STATS] Runtime: 7701s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:55:04,010 - 
+[STATS] Runtime: 7711s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:55:14,039 - 
+[STATS] Runtime: 7721s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:55:24,037 - 
+[STATS] Runtime: 7731s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:55:34,053 - 
+[STATS] Runtime: 7741s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:55:44,070 - 
+[STATS] Runtime: 7751s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:55:54,089 - 
+[STATS] Runtime: 7761s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:56:04,106 - 
+[STATS] Runtime: 7771s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:56:14,121 - 
+[STATS] Runtime: 7781s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:56:24,136 - 
+[STATS] Runtime: 7791s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:56:34,152 - 
+[STATS] Runtime: 7802s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:56:44,168 - 
+[STATS] Runtime: 7812s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:56:54,189 - 
+[STATS] Runtime: 7822s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:57:04,204 - 
+[STATS] Runtime: 7832s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:57:14,223 - 
+[STATS] Runtime: 7842s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:57:24,240 - 
+[STATS] Runtime: 7852s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:57:34,257 - 
+[STATS] Runtime: 7862s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:57:44,273 - 
+[STATS] Runtime: 7872s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:57:54,289 - 
+[STATS] Runtime: 7882s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:58:04,312 - 
+[STATS] Runtime: 7892s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:58:14,321 - 
+[STATS] Runtime: 7902s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:58:24,335 - 
+[STATS] Runtime: 7912s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:58:34,350 - 
+[STATS] Runtime: 7922s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:58:44,367 - 
+[STATS] Runtime: 7932s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:58:54,379 - 
+[STATS] Runtime: 7942s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:59:04,395 - 
+[STATS] Runtime: 7952s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:59:14,412 - 
+[STATS] Runtime: 7962s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:59:24,430 - 
+[STATS] Runtime: 7972s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:59:34,470 - 
+[STATS] Runtime: 7982s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:59:44,467 - 
+[STATS] Runtime: 7992s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-16 23:59:54,486 - 
+[STATS] Runtime: 8002s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:00:04,500 - 
+[STATS] Runtime: 8012s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:00:14,513 - 
+[STATS] Runtime: 8022s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:00:24,525 - 
+[STATS] Runtime: 8032s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:00:34,571 - 
+[STATS] Runtime: 8042s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:00:44,563 - 
+[STATS] Runtime: 8052s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:00:54,575 - 
+[STATS] Runtime: 8062s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:01:04,589 - 
+[STATS] Runtime: 8072s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:01:14,603 - 
+[STATS] Runtime: 8082s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:01:24,618 - 
+[STATS] Runtime: 8092s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:01:34,640 - 
+[STATS] Runtime: 8102s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:01:44,652 - 
+[STATS] Runtime: 8112s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:01:54,671 - 
+[STATS] Runtime: 8122s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:02:04,684 - 
+[STATS] Runtime: 8132s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:02:14,698 - 
+[STATS] Runtime: 8142s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:02:24,715 - 
+[STATS] Runtime: 8152s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:02:34,735 - 
+[STATS] Runtime: 8162s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:02:44,750 - 
+[STATS] Runtime: 8172s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:02:54,766 - 
+[STATS] Runtime: 8182s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:03:04,779 - 
+[STATS] Runtime: 8192s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:03:14,795 - 
+[STATS] Runtime: 8202s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:03:24,806 - 
+[STATS] Runtime: 8212s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:03:34,832 - 
+[STATS] Runtime: 8222s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:03:44,842 - 
+[STATS] Runtime: 8232s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:03:54,865 - 
+[STATS] Runtime: 8242s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:04:04,877 - 
+[STATS] Runtime: 8252s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:04:14,909 - 
+[STATS] Runtime: 8262s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:04:24,913 - 
+[STATS] Runtime: 8272s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:04:34,925 - 
+[STATS] Runtime: 8282s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:04:44,940 - 
+[STATS] Runtime: 8292s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:04:54,960 - 
+[STATS] Runtime: 8302s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:05:04,972 - 
+[STATS] Runtime: 8312s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:05:14,990 - 
+[STATS] Runtime: 8322s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:05:25,012 - 
+[STATS] Runtime: 8332s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:05:35,019 - 
+[STATS] Runtime: 8342s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:05:45,034 - 
+[STATS] Runtime: 8352s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:05:55,054 - 
+[STATS] Runtime: 8362s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:06:05,072 - 
+[STATS] Runtime: 8372s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:06:15,085 - 
+[STATS] Runtime: 8382s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:06:25,102 - 
+[STATS] Runtime: 8392s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:06:35,145 - 
+[STATS] Runtime: 8402s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:06:45,137 - 
+[STATS] Runtime: 8412s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:06:55,157 - 
+[STATS] Runtime: 8423s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:07:05,175 - 
+[STATS] Runtime: 8433s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:07:15,188 - 
+[STATS] Runtime: 8443s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:07:25,203 - 
+[STATS] Runtime: 8453s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:07:35,229 - 
+[STATS] Runtime: 8463s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:07:45,238 - 
+[STATS] Runtime: 8473s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:07:55,252 - 
+[STATS] Runtime: 8483s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:08:05,267 - 
+[STATS] Runtime: 8493s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:08:15,284 - 
+[STATS] Runtime: 8503s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:08:25,299 - 
+[STATS] Runtime: 8513s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:08:35,318 - 
+[STATS] Runtime: 8523s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:08:45,330 - 
+[STATS] Runtime: 8533s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:08:55,347 - 
+[STATS] Runtime: 8543s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:09:05,361 - 
+[STATS] Runtime: 8553s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:09:15,376 - 
+[STATS] Runtime: 8563s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:09:25,392 - 
+[STATS] Runtime: 8573s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:09:35,410 - 
+[STATS] Runtime: 8583s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:09:45,424 - 
+[STATS] Runtime: 8593s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:09:55,450 - 
+[STATS] Runtime: 8603s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:10:05,453 - 
+[STATS] Runtime: 8613s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:10:15,473 - 
+[STATS] Runtime: 8623s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:10:25,493 - 
+[STATS] Runtime: 8633s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:10:35,531 - 
+[STATS] Runtime: 8643s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:10:45,523 - 
+[STATS] Runtime: 8653s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:10:55,544 - 
+[STATS] Runtime: 8663s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:11:05,553 - 
+[STATS] Runtime: 8673s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:11:15,573 - 
+[STATS] Runtime: 8683s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:11:25,591 - 
+[STATS] Runtime: 8693s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:11:35,610 - 
+[STATS] Runtime: 8703s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:11:45,616 - 
+[STATS] Runtime: 8713s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:11:55,638 - 
+[STATS] Runtime: 8723s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:12:05,648 - 
+[STATS] Runtime: 8733s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:12:15,667 - 
+[STATS] Runtime: 8743s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:12:25,680 - 
+[STATS] Runtime: 8753s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:12:35,710 - 
+[STATS] Runtime: 8763s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:12:45,717 - 
+[STATS] Runtime: 8773s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:12:55,739 - 
+[STATS] Runtime: 8783s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:13:05,746 - 
+[STATS] Runtime: 8793s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:13:15,761 - 
+[STATS] Runtime: 8803s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:13:25,779 - 
+[STATS] Runtime: 8813s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:13:35,790 - 
+[STATS] Runtime: 8823s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:13:45,807 - 
+[STATS] Runtime: 8833s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:13:55,823 - 
+[STATS] Runtime: 8843s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:14:05,843 - 
+[STATS] Runtime: 8853s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:14:15,859 - 
+[STATS] Runtime: 8863s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:14:25,877 - 
+[STATS] Runtime: 8873s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:14:35,892 - 
+[STATS] Runtime: 8883s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:14:45,903 - 
+[STATS] Runtime: 8893s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:14:55,917 - 
+[STATS] Runtime: 8903s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:15:05,934 - 
+[STATS] Runtime: 8913s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:15:15,949 - 
+[STATS] Runtime: 8923s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:15:25,964 - 
+[STATS] Runtime: 8933s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:15:36,001 - 
+[STATS] Runtime: 8943s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:15:45,999 - 
+[STATS] Runtime: 8953s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:15:56,020 - 
+[STATS] Runtime: 8963s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:16:06,035 - 
+[STATS] Runtime: 8973s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:16:16,058 - 
+[STATS] Runtime: 8983s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:16:26,070 - 
+[STATS] Runtime: 8993s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:16:36,086 - 
+[STATS] Runtime: 9003s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:16:46,102 - 
+[STATS] Runtime: 9013s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:16:56,125 - 
+[STATS] Runtime: 9023s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:17:06,138 - 
+[STATS] Runtime: 9033s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:17:16,157 - 
+[STATS] Runtime: 9044s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:17:26,168 - 
+[STATS] Runtime: 9054s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:17:36,182 - 
+[STATS] Runtime: 9064s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:17:46,199 - 
+[STATS] Runtime: 9074s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:17:56,218 - 
+[STATS] Runtime: 9084s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:18:06,246 - 
+[STATS] Runtime: 9094s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:18:16,257 - 
+[STATS] Runtime: 9104s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:18:26,266 - 
+[STATS] Runtime: 9114s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:18:36,288 - 
+[STATS] Runtime: 9124s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:18:46,301 - 
+[STATS] Runtime: 9134s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:18:56,333 - 
+[STATS] Runtime: 9144s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:19:06,329 - 
+[STATS] Runtime: 9154s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:19:16,351 - 
+[STATS] Runtime: 9164s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:19:26,362 - 
+[STATS] Runtime: 9174s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:19:36,381 - 
+[STATS] Runtime: 9184s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:19:46,404 - 
+[STATS] Runtime: 9194s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:19:56,415 - 
+[STATS] Runtime: 9204s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:20:06,452 - 
+[STATS] Runtime: 9214s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:20:16,450 - 
+[STATS] Runtime: 9224s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:20:26,464 - 
+[STATS] Runtime: 9234s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:20:36,485 - 
+[STATS] Runtime: 9244s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:20:46,514 - 
+[STATS] Runtime: 9254s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:20:56,508 - 
+[STATS] Runtime: 9264s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:21:06,524 - 
+[STATS] Runtime: 9274s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:21:16,538 - 
+[STATS] Runtime: 9284s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:21:26,559 - 
+[STATS] Runtime: 9294s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:21:36,569 - 
+[STATS] Runtime: 9304s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:21:46,584 - 
+[STATS] Runtime: 9314s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:21:56,603 - 
+[STATS] Runtime: 9324s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:22:06,623 - 
+[STATS] Runtime: 9334s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:22:16,638 - 
+[STATS] Runtime: 9344s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:22:26,653 - 
+[STATS] Runtime: 9354s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:22:36,672 - 
+[STATS] Runtime: 9364s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:22:46,715 - 
+[STATS] Runtime: 9374s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:22:56,700 - 
+[STATS] Runtime: 9384s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:23:06,719 - 
+[STATS] Runtime: 9394s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:23:16,736 - 
+[STATS] Runtime: 9404s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:23:26,746 - 
+[STATS] Runtime: 9414s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:23:36,764 - 
+[STATS] Runtime: 9424s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:23:46,779 - 
+[STATS] Runtime: 9434s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:23:56,792 - 
+[STATS] Runtime: 9444s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:24:06,809 - 
+[STATS] Runtime: 9454s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:24:16,825 - 
+[STATS] Runtime: 9464s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:24:26,845 - 
+[STATS] Runtime: 9474s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:24:36,857 - 
+[STATS] Runtime: 9484s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:24:46,880 - 
+[STATS] Runtime: 9494s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:24:56,890 - 
+[STATS] Runtime: 9504s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:25:06,910 - 
+[STATS] Runtime: 9514s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:25:16,923 - 
+[STATS] Runtime: 9524s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:25:26,944 - 
+[STATS] Runtime: 9534s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:25:36,956 - 
+[STATS] Runtime: 9544s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:25:46,973 - 
+[STATS] Runtime: 9554s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:25:56,987 - 
+[STATS] Runtime: 9564s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:26:06,999 - 
+[STATS] Runtime: 9574s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:26:17,022 - 
+[STATS] Runtime: 9584s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:26:27,035 - 
+[STATS] Runtime: 9594s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:26:37,051 - 
+[STATS] Runtime: 9604s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:26:47,086 - 
+[STATS] Runtime: 9614s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:26:57,082 - 
+[STATS] Runtime: 9624s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:27:07,096 - 
+[STATS] Runtime: 9634s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:27:17,109 - 
+[STATS] Runtime: 9644s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:27:27,125 - 
+[STATS] Runtime: 9654s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:27:37,140 - 
+[STATS] Runtime: 9664s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:27:47,162 - 
+[STATS] Runtime: 9675s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:27:57,168 - 
+[STATS] Runtime: 9685s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:28:07,184 - 
+[STATS] Runtime: 9695s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:28:17,202 - 
+[STATS] Runtime: 9705s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:28:27,214 - 
+[STATS] Runtime: 9715s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:28:37,251 - 
+[STATS] Runtime: 9725s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:28:47,243 - 
+[STATS] Runtime: 9735s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:28:57,257 - 
+[STATS] Runtime: 9745s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:29:07,268 - 
+[STATS] Runtime: 9755s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:29:17,285 - 
+[STATS] Runtime: 9765s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:29:27,297 - 
+[STATS] Runtime: 9775s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:29:37,310 - 
+[STATS] Runtime: 9785s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:29:47,328 - 
+[STATS] Runtime: 9795s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:29:57,344 - 
+[STATS] Runtime: 9805s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:30:07,362 - 
+[STATS] Runtime: 9815s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:30:17,376 - 
+[STATS] Runtime: 9825s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:30:27,390 - 
+[STATS] Runtime: 9835s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:30:37,404 - 
+[STATS] Runtime: 9845s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:30:47,424 - 
+[STATS] Runtime: 9855s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:30:57,438 - 
+[STATS] Runtime: 9865s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:31:07,455 - 
+[STATS] Runtime: 9875s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:31:17,470 - 
+[STATS] Runtime: 9885s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:31:27,485 - 
+[STATS] Runtime: 9895s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:31:37,501 - 
+[STATS] Runtime: 9905s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:31:47,541 - 
+[STATS] Runtime: 9915s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:31:57,532 - 
+[STATS] Runtime: 9925s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:32:07,554 - 
+[STATS] Runtime: 9935s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:32:17,568 - 
+[STATS] Runtime: 9945s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:32:27,579 - 
+[STATS] Runtime: 9955s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:32:37,598 - 
+[STATS] Runtime: 9965s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:32:47,610 - 
+[STATS] Runtime: 9975s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:32:57,626 - 
+[STATS] Runtime: 9985s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:33:07,671 - 
+[STATS] Runtime: 9995s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:33:17,657 - 
+[STATS] Runtime: 10005s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:33:27,677 - 
+[STATS] Runtime: 10015s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:33:37,711 - 
+[STATS] Runtime: 10025s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:33:47,731 - 
+[STATS] Runtime: 10035s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:33:57,722 - 
+[STATS] Runtime: 10045s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:34:07,752 - 
+[STATS] Runtime: 10055s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:34:17,766 - 
+[STATS] Runtime: 10065s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:34:27,783 - 
+[STATS] Runtime: 10075s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:34:37,796 - 
+[STATS] Runtime: 10085s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:34:47,819 - 
+[STATS] Runtime: 10095s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:34:57,828 - 
+[STATS] Runtime: 10105s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:35:07,862 - 
+[STATS] Runtime: 10115s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:35:17,856 - 
+[STATS] Runtime: 10125s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:35:27,877 - 
+[STATS] Runtime: 10135s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:35:37,891 - 
+[STATS] Runtime: 10145s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:35:47,906 - 
+[STATS] Runtime: 10155s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:35:57,920 - 
+[STATS] Runtime: 10165s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:36:07,952 - 
+[STATS] Runtime: 10175s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:36:17,949 - 
+[STATS] Runtime: 10185s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:36:27,964 - 
+[STATS] Runtime: 10195s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:36:37,983 - 
+[STATS] Runtime: 10205s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:36:47,997 - 
+[STATS] Runtime: 10215s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:36:58,546 - 
+[STATS] Runtime: 10226s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:37:08,561 - 
+[STATS] Runtime: 10236s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:37:18,579 - 
+[STATS] Runtime: 10246s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:37:28,593 - 
+[STATS] Runtime: 10256s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:37:38,613 - 
+[STATS] Runtime: 10266s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:37:48,628 - 
+[STATS] Runtime: 10276s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:37:58,648 - 
+[STATS] Runtime: 10286s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:38:08,666 - 
+[STATS] Runtime: 10296s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:38:18,700 - 
+[STATS] Runtime: 10306s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:38:28,696 - 
+[STATS] Runtime: 10316s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:38:38,711 - 
+[STATS] Runtime: 10326s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:38:48,723 - 
+[STATS] Runtime: 10336s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:38:58,754 - 
+[STATS] Runtime: 10346s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:39:08,753 - 
+[STATS] Runtime: 10356s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:39:18,775 - 
+[STATS] Runtime: 10366s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:39:28,784 - 
+[STATS] Runtime: 10376s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:39:38,803 - 
+[STATS] Runtime: 10386s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:39:48,817 - 
+[STATS] Runtime: 10396s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:39:58,836 - 
+[STATS] Runtime: 10406s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:40:08,846 - 
+[STATS] Runtime: 10416s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:40:18,864 - 
+[STATS] Runtime: 10426s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:40:28,878 - 
+[STATS] Runtime: 10436s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:40:38,894 - 
+[STATS] Runtime: 10446s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:40:48,904 - 
+[STATS] Runtime: 10456s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:40:58,921 - 
+[STATS] Runtime: 10466s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:41:08,936 - 
+[STATS] Runtime: 10476s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:41:18,947 - 
+[STATS] Runtime: 10486s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:41:28,966 - 
+[STATS] Runtime: 10496s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:41:38,984 - 
+[STATS] Runtime: 10506s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:41:49,000 - 
+[STATS] Runtime: 10516s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:41:59,018 - 
+[STATS] Runtime: 10526s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:42:09,036 - 
+[STATS] Runtime: 10536s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:42:19,056 - 
+[STATS] Runtime: 10546s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:42:29,074 - 
+[STATS] Runtime: 10556s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:42:39,095 - 
+[STATS] Runtime: 10566s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:42:49,103 - 
+[STATS] Runtime: 10576s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:42:59,116 - 
+[STATS] Runtime: 10586s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:43:09,136 - 
+[STATS] Runtime: 10596s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:43:19,151 - 
+[STATS] Runtime: 10607s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:43:29,166 - 
+[STATS] Runtime: 10617s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:43:39,183 - 
+[STATS] Runtime: 10627s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:43:49,197 - 
+[STATS] Runtime: 10637s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:43:59,216 - 
+[STATS] Runtime: 10647s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:44:09,228 - 
+[STATS] Runtime: 10657s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:44:19,268 - 
+[STATS] Runtime: 10667s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:44:29,264 - 
+[STATS] Runtime: 10677s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:44:39,281 - 
+[STATS] Runtime: 10687s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:44:49,295 - 
+[STATS] Runtime: 10697s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:44:59,326 - 
+[STATS] Runtime: 10707s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:45:09,325 - 
+[STATS] Runtime: 10717s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:45:19,339 - 
+[STATS] Runtime: 10727s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:45:29,354 - 
+[STATS] Runtime: 10737s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:45:39,372 - 
+[STATS] Runtime: 10747s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:45:49,385 - 
+[STATS] Runtime: 10757s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:45:59,421 - 
+[STATS] Runtime: 10767s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:46:09,416 - 
+[STATS] Runtime: 10777s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:46:19,436 - 
+[STATS] Runtime: 10787s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:46:29,447 - 
+[STATS] Runtime: 10797s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:46:39,464 - 
+[STATS] Runtime: 10807s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:46:49,480 - 
+[STATS] Runtime: 10817s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:46:59,517 - 
+[STATS] Runtime: 10827s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:47:09,520 - 
+[STATS] Runtime: 10837s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:47:19,526 - 
+[STATS] Runtime: 10847s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 00:47:29,545 - 
+[STATS] Runtime: 10857s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:28:14,525 - 
+[STATS] Runtime: 13302s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:28:25,343 - 
+[STATS] Runtime: 13313s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:28:35,330 - 
+[STATS] Runtime: 13323s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:28:45,356 - 
+[STATS] Runtime: 13333s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:28:55,391 - 
+[STATS] Runtime: 13343s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:29:05,378 - 
+[STATS] Runtime: 13353s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:29:15,447 - 
+[STATS] Runtime: 13363s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:29:25,473 - 
+[STATS] Runtime: 13373s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:29:35,490 - 
+[STATS] Runtime: 13383s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:29:45,528 - 
+[STATS] Runtime: 13393s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:29:55,514 - 
+[STATS] Runtime: 13403s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:30:05,524 - 
+[STATS] Runtime: 13413s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:30:15,548 - 
+[STATS] Runtime: 13423s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:30:25,595 - 
+[STATS] Runtime: 13433s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:30:35,576 - 
+[STATS] Runtime: 13443s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:30:45,588 - 
+[STATS] Runtime: 13453s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:30:55,628 - 
+[STATS] Runtime: 13463s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:31:05,637 - 
+[STATS] Runtime: 13473s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:31:15,626 - 
+[STATS] Runtime: 13483s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:31:25,663 - 
+[STATS] Runtime: 13493s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:31:35,652 - 
+[STATS] Runtime: 13503s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:31:45,692 - 
+[STATS] Runtime: 13513s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:31:55,707 - 
+[STATS] Runtime: 13523s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:32:05,692 - 
+[STATS] Runtime: 13533s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:32:15,708 - 
+[STATS] Runtime: 13543s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:32:25,721 - 
+[STATS] Runtime: 13553s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:32:35,733 - 
+[STATS] Runtime: 13563s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:32:45,748 - 
+[STATS] Runtime: 13573s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:32:55,767 - 
+[STATS] Runtime: 13583s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:33:05,779 - 
+[STATS] Runtime: 13593s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:33:15,794 - 
+[STATS] Runtime: 13603s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:33:25,811 - 
+[STATS] Runtime: 13613s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:33:35,828 - 
+[STATS] Runtime: 13623s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:33:45,846 - 
+[STATS] Runtime: 13633s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:33:55,863 - 
+[STATS] Runtime: 13643s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:34:05,876 - 
+[STATS] Runtime: 13653s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:34:15,891 - 
+[STATS] Runtime: 13663s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:34:25,911 - 
+[STATS] Runtime: 13673s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:34:35,925 - 
+[STATS] Runtime: 13683s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:34:45,938 - 
+[STATS] Runtime: 13693s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:34:55,954 - 
+[STATS] Runtime: 13703s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:35:05,967 - 
+[STATS] Runtime: 13713s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:35:15,980 - 
+[STATS] Runtime: 13723s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:35:25,995 - 
+[STATS] Runtime: 13733s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:35:36,010 - 
+[STATS] Runtime: 13743s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:35:46,025 - 
+[STATS] Runtime: 13753s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:35:56,042 - 
+[STATS] Runtime: 13763s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:36:06,057 - 
+[STATS] Runtime: 13773s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:36:16,071 - 
+[STATS] Runtime: 13783s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:36:26,090 - 
+[STATS] Runtime: 13793s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:36:36,106 - 
+[STATS] Runtime: 13803s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:36:46,120 - 
+[STATS] Runtime: 13813s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:36:56,136 - 
+[STATS] Runtime: 13823s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:37:06,151 - 
+[STATS] Runtime: 13834s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:37:16,163 - 
+[STATS] Runtime: 13844s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:37:26,178 - 
+[STATS] Runtime: 13854s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:37:36,195 - 
+[STATS] Runtime: 13864s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:37:46,209 - 
+[STATS] Runtime: 13874s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:37:56,225 - 
+[STATS] Runtime: 13884s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:38:06,240 - 
+[STATS] Runtime: 13894s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:38:16,254 - 
+[STATS] Runtime: 13904s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:38:26,269 - 
+[STATS] Runtime: 13914s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:38:36,287 - 
+[STATS] Runtime: 13924s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:38:46,301 - 
+[STATS] Runtime: 13934s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:38:56,319 - 
+[STATS] Runtime: 13944s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:39:06,335 - 
+[STATS] Runtime: 13954s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:39:16,351 - 
+[STATS] Runtime: 13964s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:39:26,365 - 
+[STATS] Runtime: 13974s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:39:36,384 - 
+[STATS] Runtime: 13984s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:39:46,398 - 
+[STATS] Runtime: 13994s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:39:56,417 - 
+[STATS] Runtime: 14004s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:40:06,430 - 
+[STATS] Runtime: 14014s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:40:16,444 - 
+[STATS] Runtime: 14024s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:40:26,458 - 
+[STATS] Runtime: 14034s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:40:36,471 - 
+[STATS] Runtime: 14044s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:40:46,488 - 
+[STATS] Runtime: 14054s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:40:56,504 - 
+[STATS] Runtime: 14064s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:41:06,518 - 
+[STATS] Runtime: 14074s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:41:16,532 - 
+[STATS] Runtime: 14084s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:41:26,549 - 
+[STATS] Runtime: 14094s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:41:36,566 - 
+[STATS] Runtime: 14104s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:41:46,581 - 
+[STATS] Runtime: 14114s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:41:56,594 - 
+[STATS] Runtime: 14124s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:42:06,608 - 
+[STATS] Runtime: 14134s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 01:42:16,623 - 
+[STATS] Runtime: 14144s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 10:05:52,674 - 
+[STATS] Runtime: 44360s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 10:06:03,489 - 
+[STATS] Runtime: 44371s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 10:06:13,510 - 
+[STATS] Runtime: 44381s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 10:06:23,481 - 
+[STATS] Runtime: 44391s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 10:06:33,493 - 
+[STATS] Runtime: 44401s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 10:06:43,554 - 
+[STATS] Runtime: 44411s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 10:06:53,543 - 
+[STATS] Runtime: 44421s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 10:07:03,602 - 
+[STATS] Runtime: 44431s | Opportunities/min: 0.0 | Trades: 0
+
+2026-02-17 10:07:13,623 - 
+[STATS] Runtime: 44441s | Opportunities/min: 0.0 | Trades: 0
+

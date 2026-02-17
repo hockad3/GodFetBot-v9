@@ -1,0 +1,1667 @@
+2026-02-16 20:07:25,217 - ======================================================================
+2026-02-16 20:07:25,217 - ULTIMATE POLYMARKET BOT v5.0 - INITIALIZED
+2026-02-16 20:07:25,217 - ======================================================================
+2026-02-16 20:07:25,217 - Balance: $20.00
+2026-02-16 20:07:25,217 - QuickBuy: $0.50, $1.00, $2.00, $4.00
+2026-02-16 20:07:25,217 - Scan: 500ms (ULTRA FAST)
+2026-02-16 20:07:25,217 - Strategies: Whale Copy, Order Book, Closing Markets, Spreads
+2026-02-16 20:07:25,218 - ======================================================================
+2026-02-16 20:07:25,218 - 
+[STARTING] Press Ctrl+C to stop
+
+2026-02-16 20:07:29,755 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:07:34,780 - 
+[PERFORMANCE] Scan time: 44ms | Target: <500ms
+2026-02-16 20:07:39,799 - 
+[PERFORMANCE] Scan time: 56ms | Target: <500ms
+2026-02-16 20:07:44,806 - 
+[PERFORMANCE] Scan time: 51ms | Target: <500ms
+2026-02-16 20:07:49,799 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 20:07:54,803 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:07:59,804 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:08:04,827 - 
+[PERFORMANCE] Scan time: 42ms | Target: <500ms
+2026-02-16 20:08:09,824 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:08:14,827 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:08:19,840 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:08:24,851 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:08:29,855 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:08:34,893 - 
+[PERFORMANCE] Scan time: 58ms | Target: <500ms
+2026-02-16 20:08:39,868 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:08:44,885 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:08:49,892 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:08:54,896 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:08:59,915 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:09:04,916 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:09:09,923 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:09:14,934 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:09:19,941 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:09:24,950 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:09:29,960 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:09:34,965 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:09:39,999 - 
+[PERFORMANCE] Scan time: 54ms | Target: <500ms
+2026-02-16 20:09:44,984 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:09:49,993 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:09:55,006 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:10:00,014 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:10:05,024 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 20:10:10,025 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:10:15,042 - 
+[PERFORMANCE] Scan time: 39ms | Target: <500ms
+2026-02-16 20:10:20,040 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:10:25,068 - 
+[PERFORMANCE] Scan time: 46ms | Target: <500ms
+2026-02-16 20:10:30,062 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:10:35,076 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 20:10:40,074 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:10:45,082 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:10:50,100 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:10:55,101 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:11:00,114 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:11:05,121 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:11:10,132 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:11:15,151 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 20:11:20,148 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:11:25,161 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:11:30,164 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:11:35,169 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:11:40,181 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:11:45,199 - 
+[PERFORMANCE] Scan time: 39ms | Target: <500ms
+2026-02-16 20:11:50,198 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:11:55,204 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:12:00,221 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:12:05,225 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:12:10,232 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:12:15,240 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:12:20,248 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:12:25,258 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:12:30,266 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:12:35,274 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:12:40,304 - 
+[PERFORMANCE] Scan time: 51ms | Target: <500ms
+2026-02-16 20:12:45,293 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:12:50,302 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:12:55,308 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:13:00,339 - 
+[PERFORMANCE] Scan time: 48ms | Target: <500ms
+2026-02-16 20:13:05,332 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:13:10,343 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:13:15,343 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:13:20,348 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:13:25,357 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:13:30,365 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:13:35,374 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:13:40,381 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:13:45,398 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:13:50,413 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 20:13:55,418 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:14:00,429 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:14:05,447 - 
+[PERFORMANCE] Scan time: 43ms | Target: <500ms
+2026-02-16 20:14:10,468 - 
+[PERFORMANCE] Scan time: 57ms | Target: <500ms
+2026-02-16 20:14:15,445 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:14:20,453 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:14:25,465 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:14:30,474 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:14:35,488 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:14:40,497 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:14:45,509 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 20:14:50,511 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:14:55,519 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:15:00,523 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:15:05,532 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:15:10,539 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:15:15,547 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:15:20,560 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:15:25,581 - 
+[PERFORMANCE] Scan time: 46ms | Target: <500ms
+2026-02-16 20:15:30,582 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 20:15:35,583 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:15:40,587 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:15:45,597 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:15:50,611 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:15:55,616 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:16:00,634 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 20:16:05,631 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:16:10,636 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:16:15,655 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:16:20,677 - 
+[PERFORMANCE] Scan time: 47ms | Target: <500ms
+2026-02-16 20:16:25,662 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:16:30,704 - 
+[PERFORMANCE] Scan time: 59ms | Target: <500ms
+2026-02-16 20:16:35,683 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:16:40,691 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:16:45,700 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:16:50,747 - 
+[PERFORMANCE] Scan time: 63ms | Target: <500ms
+2026-02-16 20:16:55,718 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:17:00,732 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:17:05,736 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:17:10,743 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:17:15,770 - 
+[PERFORMANCE] Scan time: 46ms | Target: <500ms
+2026-02-16 20:17:20,765 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:17:25,774 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:17:30,795 - 
+[PERFORMANCE] Scan time: 44ms | Target: <500ms
+2026-02-16 20:17:35,788 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:17:40,799 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:17:45,809 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:17:50,815 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:17:55,833 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 20:18:00,858 - 
+[PERFORMANCE] Scan time: 51ms | Target: <500ms
+2026-02-16 20:18:05,842 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:18:10,856 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 20:18:15,861 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:18:20,871 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:18:25,870 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:18:30,883 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:18:35,899 - 
+[PERFORMANCE] Scan time: 40ms | Target: <500ms
+2026-02-16 20:18:40,899 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:18:45,907 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:18:50,924 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 20:18:55,928 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:19:00,939 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 20:19:05,945 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:19:10,944 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:19:15,953 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:19:20,970 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 20:19:25,975 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:19:30,989 - 
+[PERFORMANCE] Scan time: 39ms | Target: <500ms
+2026-02-16 20:19:35,987 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:19:41,002 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 20:19:46,007 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:19:51,009 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:19:56,026 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:20:01,040 - 
+[PERFORMANCE] Scan time: 39ms | Target: <500ms
+2026-02-16 20:20:06,038 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:20:11,054 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 20:20:16,052 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:20:21,062 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:20:26,071 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:20:31,074 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:20:36,088 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:20:41,100 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 20:20:46,104 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:20:51,115 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:20:56,127 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:21:01,158 - 
+[PERFORMANCE] Scan time: 57ms | Target: <500ms
+2026-02-16 20:21:06,154 - 
+[PERFORMANCE] Scan time: 44ms | Target: <500ms
+2026-02-16 20:21:11,157 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 20:21:16,162 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 20:21:21,164 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:21:26,170 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:21:31,204 - 
+[PERFORMANCE] Scan time: 53ms | Target: <500ms
+2026-02-16 20:21:36,188 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:21:41,203 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 20:21:46,205 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:21:51,226 - 
+[PERFORMANCE] Scan time: 40ms | Target: <500ms
+2026-02-16 20:21:56,229 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:22:01,242 - 
+[PERFORMANCE] Scan time: 39ms | Target: <500ms
+2026-02-16 20:22:06,247 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 20:22:11,250 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:22:16,274 - 
+[PERFORMANCE] Scan time: 48ms | Target: <500ms
+2026-02-16 20:22:21,271 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:22:26,273 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:22:31,284 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:22:36,292 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:22:41,304 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:22:46,335 - 
+[PERFORMANCE] Scan time: 46ms | Target: <500ms
+2026-02-16 20:22:51,330 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:22:56,332 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:23:01,341 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:23:06,350 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:23:11,358 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:23:16,366 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:23:21,376 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:23:26,387 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:23:31,391 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:23:36,404 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:23:41,417 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:23:46,423 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:23:51,435 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:23:56,442 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:24:01,447 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:24:06,463 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:24:11,469 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:24:16,475 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:24:21,482 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:24:26,494 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:24:31,502 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:24:36,509 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:24:41,526 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:24:46,540 - 
+[PERFORMANCE] Scan time: 40ms | Target: <500ms
+2026-02-16 20:24:51,539 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:24:56,550 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:25:01,576 - 
+[PERFORMANCE] Scan time: 45ms | Target: <500ms
+2026-02-16 20:25:06,569 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:25:11,586 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:25:16,587 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:25:21,597 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:25:26,606 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:25:31,623 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:25:36,643 - 
+[PERFORMANCE] Scan time: 43ms | Target: <500ms
+2026-02-16 20:25:41,645 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 20:25:46,648 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:25:51,652 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:25:56,665 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:26:01,678 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 20:26:06,682 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:26:11,687 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:26:16,721 - 
+[PERFORMANCE] Scan time: 54ms | Target: <500ms
+2026-02-16 20:26:21,700 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:26:26,713 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:26:31,738 - 
+[PERFORMANCE] Scan time: 49ms | Target: <500ms
+2026-02-16 20:26:36,723 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:26:41,744 - 
+[PERFORMANCE] Scan time: 41ms | Target: <500ms
+2026-02-16 20:26:46,758 - 
+[PERFORMANCE] Scan time: 48ms | Target: <500ms
+2026-02-16 20:26:51,751 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:26:56,755 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:27:01,769 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 20:27:06,769 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:27:11,782 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:27:16,785 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:27:21,801 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:27:26,806 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:27:31,813 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:27:36,827 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 20:27:41,851 - 
+[PERFORMANCE] Scan time: 52ms | Target: <500ms
+2026-02-16 20:27:46,837 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:27:51,842 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:27:56,852 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:28:01,867 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:28:06,880 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:28:11,886 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:28:16,909 - 
+[PERFORMANCE] Scan time: 44ms | Target: <500ms
+2026-02-16 20:28:21,899 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:28:26,909 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:28:31,932 - 
+[PERFORMANCE] Scan time: 42ms | Target: <500ms
+2026-02-16 20:28:36,928 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:28:41,962 - 
+[PERFORMANCE] Scan time: 51ms | Target: <500ms
+2026-02-16 20:28:46,948 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:28:51,957 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:28:56,967 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:29:01,975 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:29:06,998 - 
+[PERFORMANCE] Scan time: 39ms | Target: <500ms
+2026-02-16 20:29:12,015 - 
+[PERFORMANCE] Scan time: 48ms | Target: <500ms
+2026-02-16 20:29:17,019 - 
+[PERFORMANCE] Scan time: 40ms | Target: <500ms
+2026-02-16 20:29:22,018 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:29:27,025 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:29:32,031 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:29:37,058 - 
+[PERFORMANCE] Scan time: 43ms | Target: <500ms
+2026-02-16 20:29:42,048 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:29:47,082 - 
+[PERFORMANCE] Scan time: 50ms | Target: <500ms
+2026-02-16 20:29:52,067 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:29:57,074 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:30:02,105 - 
+[PERFORMANCE] Scan time: 46ms | Target: <500ms
+2026-02-16 20:30:07,097 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:30:12,108 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:30:17,119 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:30:22,153 - 
+[PERFORMANCE] Scan time: 52ms | Target: <500ms
+2026-02-16 20:30:27,133 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:30:32,145 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:30:37,160 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:30:42,162 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:30:47,174 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:30:52,187 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:30:57,185 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:31:02,206 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:31:07,216 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:31:12,217 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:31:17,230 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:31:22,235 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:31:27,243 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:31:32,261 - 
+[PERFORMANCE] Scan time: 44ms | Target: <500ms
+2026-02-16 20:31:37,257 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:31:42,290 - 
+[PERFORMANCE] Scan time: 53ms | Target: <500ms
+2026-02-16 20:31:47,285 - 
+[PERFORMANCE] Scan time: 39ms | Target: <500ms
+2026-02-16 20:31:52,285 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:31:57,288 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:32:02,297 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:32:07,308 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:32:12,314 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:32:17,321 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:32:22,328 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:32:27,340 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:32:32,355 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:32:37,371 - 
+[PERFORMANCE] Scan time: 43ms | Target: <500ms
+2026-02-16 20:32:42,362 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:32:47,375 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:32:52,376 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:32:57,384 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:33:02,394 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:33:07,402 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:33:12,425 - 
+[PERFORMANCE] Scan time: 39ms | Target: <500ms
+2026-02-16 20:33:17,425 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:33:22,442 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:33:27,447 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:33:32,460 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:33:37,472 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:33:42,471 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:33:47,479 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:33:52,491 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:33:57,519 - 
+[PERFORMANCE] Scan time: 49ms | Target: <500ms
+2026-02-16 20:34:02,506 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:34:07,523 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:34:12,524 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:34:17,561 - 
+[PERFORMANCE] Scan time: 55ms | Target: <500ms
+2026-02-16 20:34:22,545 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:34:27,557 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:34:32,558 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:34:37,584 - 
+[PERFORMANCE] Scan time: 47ms | Target: <500ms
+2026-02-16 20:34:42,579 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:34:47,613 - 
+[PERFORMANCE] Scan time: 56ms | Target: <500ms
+2026-02-16 20:34:52,592 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:34:57,603 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:35:02,620 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 20:35:07,618 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:35:12,638 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:35:17,644 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:35:22,642 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:35:27,655 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:35:32,670 - 
+[PERFORMANCE] Scan time: 40ms | Target: <500ms
+2026-02-16 20:35:37,671 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:35:42,679 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:35:47,682 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:35:52,689 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:35:57,700 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:36:02,704 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:36:07,712 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:36:12,721 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:36:17,725 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:36:22,742 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:36:27,748 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:36:32,757 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:36:37,764 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:36:42,781 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:36:47,783 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:36:52,810 - 
+[PERFORMANCE] Scan time: 44ms | Target: <500ms
+2026-02-16 20:36:57,806 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:37:02,808 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:37:07,818 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:37:12,829 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:37:17,840 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:37:22,868 - 
+[PERFORMANCE] Scan time: 49ms | Target: <500ms
+2026-02-16 20:37:27,861 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:37:32,862 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:37:37,891 - 
+[PERFORMANCE] Scan time: 48ms | Target: <500ms
+2026-02-16 20:37:42,887 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 20:37:47,888 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:37:52,897 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:37:57,899 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:38:02,909 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:38:07,921 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:38:12,942 - 
+[PERFORMANCE] Scan time: 44ms | Target: <500ms
+2026-02-16 20:38:17,933 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:38:22,941 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:38:27,954 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:38:32,959 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:38:37,969 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:38:42,978 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:38:47,982 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:38:53,004 - 
+[PERFORMANCE] Scan time: 39ms | Target: <500ms
+2026-02-16 20:38:58,002 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:39:03,014 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:39:08,021 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:39:13,028 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:39:18,040 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:39:23,048 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:39:28,048 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:39:33,059 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:39:38,068 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:39:43,071 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:39:48,081 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:39:53,086 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:39:58,099 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:40:03,124 - 
+[PERFORMANCE] Scan time: 45ms | Target: <500ms
+2026-02-16 20:40:08,119 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:40:13,124 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:40:18,137 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:40:23,141 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:40:28,151 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:40:33,154 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:40:38,161 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:40:43,174 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:40:48,182 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:40:53,186 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:40:58,200 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:41:03,211 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:41:08,216 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:41:13,222 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:41:18,227 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:41:23,242 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:41:28,267 - 
+[PERFORMANCE] Scan time: 44ms | Target: <500ms
+2026-02-16 20:41:33,254 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:41:38,265 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:41:43,276 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:41:48,286 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:41:53,297 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:41:58,304 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:42:03,309 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:42:08,325 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:42:13,340 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 20:42:18,346 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 20:42:23,344 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:42:28,361 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 20:42:33,363 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:42:38,367 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:42:43,374 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:42:48,409 - 
+[PERFORMANCE] Scan time: 53ms | Target: <500ms
+2026-02-16 20:42:53,398 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:42:58,400 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:43:03,410 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:43:08,416 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:43:13,422 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:43:18,428 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:43:23,444 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:43:28,448 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:43:33,481 - 
+[PERFORMANCE] Scan time: 49ms | Target: <500ms
+2026-02-16 20:43:38,469 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:43:43,477 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:43:48,487 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:43:53,488 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:43:58,499 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:44:03,508 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:44:08,521 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:44:13,525 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:44:18,538 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:44:23,542 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:44:28,548 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:44:33,559 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:44:38,568 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:44:43,574 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:44:48,583 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:44:53,593 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:44:58,602 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:45:03,613 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:45:08,621 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:45:13,632 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:45:18,639 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:45:23,648 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:45:28,660 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:45:33,687 - 
+[PERFORMANCE] Scan time: 41ms | Target: <500ms
+2026-02-16 20:45:38,679 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:45:43,695 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:45:48,702 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:45:53,714 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:45:58,719 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:46:03,727 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:46:08,751 - 
+[PERFORMANCE] Scan time: 45ms | Target: <500ms
+2026-02-16 20:46:13,749 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 20:46:18,748 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:46:23,755 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:46:28,767 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:46:33,778 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:46:38,783 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:46:43,796 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:46:48,808 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:46:53,813 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:46:58,824 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:47:03,829 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:47:08,839 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:47:13,851 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:47:18,880 - 
+[PERFORMANCE] Scan time: 46ms | Target: <500ms
+2026-02-16 20:47:23,893 - 
+[PERFORMANCE] Scan time: 48ms | Target: <500ms
+2026-02-16 20:47:28,906 - 
+[PERFORMANCE] Scan time: 53ms | Target: <500ms
+2026-02-16 20:47:33,908 - 
+[PERFORMANCE] Scan time: 44ms | Target: <500ms
+2026-02-16 20:47:38,904 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:47:43,909 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:47:48,922 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:47:53,929 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:47:58,935 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:48:03,944 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:48:08,954 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:48:13,959 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:48:18,973 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:48:23,983 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:48:28,988 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:48:33,997 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:48:39,006 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:48:44,021 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 20:48:49,035 - 
+[PERFORMANCE] Scan time: 44ms | Target: <500ms
+2026-02-16 20:48:54,025 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:48:59,032 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:49:04,042 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:49:09,052 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:49:14,065 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:49:19,074 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:49:24,079 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:49:29,082 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:49:34,096 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:49:39,100 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:49:44,123 - 
+[PERFORMANCE] Scan time: 40ms | Target: <500ms
+2026-02-16 20:49:49,117 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:49:54,153 - 
+[PERFORMANCE] Scan time: 52ms | Target: <500ms
+2026-02-16 20:49:59,142 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:50:04,149 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:50:09,159 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:50:14,176 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:50:19,181 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:50:24,184 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:50:29,192 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:50:34,201 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:50:39,209 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:50:44,227 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:50:49,231 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 20:50:54,240 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:50:59,250 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:51:04,256 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:51:09,268 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:51:14,277 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:51:19,285 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:51:24,293 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:51:29,300 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:51:34,313 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:51:39,317 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:51:44,328 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:51:49,337 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:51:54,347 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:51:59,354 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:52:04,380 - 
+[PERFORMANCE] Scan time: 44ms | Target: <500ms
+2026-02-16 20:52:09,367 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:52:14,375 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:52:19,382 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:52:24,393 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:52:29,424 - 
+[PERFORMANCE] Scan time: 48ms | Target: <500ms
+2026-02-16 20:52:34,418 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:52:39,418 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:52:44,426 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:52:49,436 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:52:54,459 - 
+[PERFORMANCE] Scan time: 44ms | Target: <500ms
+2026-02-16 20:52:59,452 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:53:04,459 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:53:09,482 - 
+[PERFORMANCE] Scan time: 42ms | Target: <500ms
+2026-02-16 20:53:14,477 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:53:19,487 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:53:24,491 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:53:29,502 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:53:34,524 - 
+[PERFORMANCE] Scan time: 39ms | Target: <500ms
+2026-02-16 20:53:39,520 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:53:44,525 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:53:49,536 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:53:54,545 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:53:59,551 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:54:04,560 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:54:09,567 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:54:14,580 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:54:19,592 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 20:54:24,593 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:54:29,600 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:54:34,616 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:54:39,621 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:54:44,628 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:54:49,661 - 
+[PERFORMANCE] Scan time: 50ms | Target: <500ms
+2026-02-16 20:54:54,647 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:54:59,652 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:55:04,667 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:55:09,671 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:55:14,681 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:55:19,696 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:55:24,696 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:55:29,703 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:55:34,739 - 
+[PERFORMANCE] Scan time: 51ms | Target: <500ms
+2026-02-16 20:55:39,724 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:55:44,730 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:55:49,741 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:55:54,746 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:55:59,752 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:56:04,772 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:56:09,773 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:56:14,781 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 20:56:19,802 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 20:56:24,809 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 20:56:29,810 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:56:34,821 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:56:39,832 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:56:44,837 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:56:49,848 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:56:54,855 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:56:59,862 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:57:04,872 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 20:57:09,877 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:57:14,887 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:57:19,903 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 20:57:24,903 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:57:29,911 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:57:34,920 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:57:39,929 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:57:44,940 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:57:49,962 - 
+[PERFORMANCE] Scan time: 45ms | Target: <500ms
+2026-02-16 20:57:54,954 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:57:59,960 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:58:04,966 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:58:09,976 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:58:14,982 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:58:19,991 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:58:25,002 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 20:58:30,003 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:58:35,013 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:58:40,025 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:58:45,034 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:58:50,041 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:58:55,050 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 20:59:00,058 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:59:05,083 - 
+[PERFORMANCE] Scan time: 41ms | Target: <500ms
+2026-02-16 20:59:10,075 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:59:15,108 - 
+[PERFORMANCE] Scan time: 54ms | Target: <500ms
+2026-02-16 20:59:20,091 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 20:59:25,102 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 20:59:30,107 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:59:35,107 - 
+[PERFORMANCE] Scan time: 23ms | Target: <500ms
+2026-02-16 20:59:40,121 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 20:59:45,150 - 
+[PERFORMANCE] Scan time: 48ms | Target: <500ms
+2026-02-16 20:59:50,137 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 20:59:55,156 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 21:00:00,162 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 21:00:05,191 - 
+[PERFORMANCE] Scan time: 55ms | Target: <500ms
+2026-02-16 21:00:10,173 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 21:00:15,209 - 
+[PERFORMANCE] Scan time: 54ms | Target: <500ms
+2026-02-16 21:00:20,198 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 21:00:25,197 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:00:30,216 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 21:00:35,224 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 21:00:40,223 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:00:45,235 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 21:00:50,246 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 21:00:55,270 - 
+[PERFORMANCE] Scan time: 49ms | Target: <500ms
+2026-02-16 21:01:00,255 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:01:05,264 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:01:10,273 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 21:01:15,277 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:01:20,286 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:01:25,297 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:01:30,328 - 
+[PERFORMANCE] Scan time: 49ms | Target: <500ms
+2026-02-16 21:01:35,313 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 21:01:40,326 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 21:01:45,330 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:01:50,340 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 21:01:55,348 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:02:00,362 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 21:02:05,361 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:02:10,374 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 21:02:15,378 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:02:20,384 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:02:25,392 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:02:30,405 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 21:02:35,422 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 21:02:40,433 - 
+[PERFORMANCE] Scan time: 40ms | Target: <500ms
+2026-02-16 21:02:45,428 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:02:50,451 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 21:02:55,448 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:03:00,478 - 
+[PERFORMANCE] Scan time: 46ms | Target: <500ms
+2026-02-16 21:03:05,466 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:03:10,471 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:03:15,491 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 21:03:20,512 - 
+[PERFORMANCE] Scan time: 48ms | Target: <500ms
+2026-02-16 21:03:25,503 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 21:03:30,510 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 21:03:35,524 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 21:03:40,528 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 21:03:45,550 - 
+[PERFORMANCE] Scan time: 51ms | Target: <500ms
+2026-02-16 21:03:50,531 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:03:55,566 - 
+[PERFORMANCE] Scan time: 51ms | Target: <500ms
+2026-02-16 21:04:00,550 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:04:05,559 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:04:10,566 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:04:15,576 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:04:20,591 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 21:04:25,612 - 
+[PERFORMANCE] Scan time: 48ms | Target: <500ms
+2026-02-16 21:04:30,601 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:04:35,613 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 21:04:40,632 - 
+[PERFORMANCE] Scan time: 41ms | Target: <500ms
+2026-02-16 21:04:45,629 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 21:04:50,660 - 
+[PERFORMANCE] Scan time: 51ms | Target: <500ms
+2026-02-16 21:04:55,643 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:05:00,655 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 21:05:05,656 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:05:10,676 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 21:05:15,694 - 
+[PERFORMANCE] Scan time: 43ms | Target: <500ms
+2026-02-16 21:05:20,685 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:05:25,695 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:05:30,704 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:05:35,715 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:05:40,743 - 
+[PERFORMANCE] Scan time: 47ms | Target: <500ms
+2026-02-16 21:05:45,750 - 
+[PERFORMANCE] Scan time: 48ms | Target: <500ms
+2026-02-16 21:05:50,743 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 21:05:55,749 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 21:06:00,755 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 21:06:05,793 - 
+[PERFORMANCE] Scan time: 59ms | Target: <500ms
+2026-02-16 21:06:10,778 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 21:06:15,790 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 21:06:20,796 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 21:06:25,791 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 21:06:30,812 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 21:06:35,830 - 
+[PERFORMANCE] Scan time: 45ms | Target: <500ms
+2026-02-16 21:06:40,823 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 21:06:45,840 - 
+[PERFORMANCE] Scan time: 34ms | Target: <500ms
+2026-02-16 21:06:50,847 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 21:06:55,852 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:07:00,874 - 
+[PERFORMANCE] Scan time: 39ms | Target: <500ms
+2026-02-16 21:07:05,871 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 21:07:10,882 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 21:07:15,883 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:07:20,905 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 21:07:25,905 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 21:07:30,936 - 
+[PERFORMANCE] Scan time: 47ms | Target: <500ms
+2026-02-16 21:07:35,927 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 21:07:40,937 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 21:07:45,964 - 
+[PERFORMANCE] Scan time: 47ms | Target: <500ms
+2026-02-16 21:07:50,973 - 
+[PERFORMANCE] Scan time: 46ms | Target: <500ms
+2026-02-16 21:07:55,961 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:08:00,969 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:08:05,985 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 21:08:10,997 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 21:08:16,026 - 
+[PERFORMANCE] Scan time: 55ms | Target: <500ms
+2026-02-16 21:08:21,028 - 
+[PERFORMANCE] Scan time: 46ms | Target: <500ms
+2026-02-16 21:08:26,017 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:08:31,025 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:08:36,054 - 
+[PERFORMANCE] Scan time: 45ms | Target: <500ms
+2026-02-16 21:08:41,070 - 
+[PERFORMANCE] Scan time: 51ms | Target: <500ms
+2026-02-16 21:08:46,051 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 21:08:51,065 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 21:08:56,074 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 21:09:01,080 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 21:09:06,090 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 21:09:11,117 - 
+[PERFORMANCE] Scan time: 49ms | Target: <500ms
+2026-02-16 21:09:16,105 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:09:21,113 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:09:26,135 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 21:09:31,133 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:09:36,150 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 21:09:41,166 - 
+[PERFORMANCE] Scan time: 42ms | Target: <500ms
+2026-02-16 21:09:46,162 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 21:09:51,184 - 
+[PERFORMANCE] Scan time: 44ms | Target: <500ms
+2026-02-16 21:09:56,177 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 21:10:01,212 - 
+[PERFORMANCE] Scan time: 50ms | Target: <500ms
+2026-02-16 21:10:06,203 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 21:10:11,211 - 
+[PERFORMANCE] Scan time: 35ms | Target: <500ms
+2026-02-16 21:10:16,225 - 
+[PERFORMANCE] Scan time: 42ms | Target: <500ms
+2026-02-16 21:10:21,217 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 21:10:26,224 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:10:31,249 - 
+[PERFORMANCE] Scan time: 43ms | Target: <500ms
+2026-02-16 21:10:36,242 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:10:41,248 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 21:10:46,283 - 
+[PERFORMANCE] Scan time: 50ms | Target: <500ms
+2026-02-16 21:10:51,270 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 21:10:56,281 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 21:11:01,288 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 21:11:06,293 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:11:11,325 - 
+[PERFORMANCE] Scan time: 48ms | Target: <500ms
+2026-02-16 21:11:16,311 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:11:21,320 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:11:26,329 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:11:31,338 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:11:36,351 - 
+[PERFORMANCE] Scan time: 33ms | Target: <500ms
+2026-02-16 21:11:41,352 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 21:11:46,366 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:11:51,374 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:11:56,381 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:12:01,390 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:12:06,399 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:12:11,412 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 21:12:16,420 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 21:12:21,444 - 
+[PERFORMANCE] Scan time: 46ms | Target: <500ms
+2026-02-16 21:12:26,431 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:12:31,450 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 21:12:36,467 - 
+[PERFORMANCE] Scan time: 47ms | Target: <500ms
+2026-02-16 21:12:41,453 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:12:46,463 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:12:51,483 - 
+[PERFORMANCE] Scan time: 40ms | Target: <500ms
+2026-02-16 21:12:56,489 - 
+[PERFORMANCE] Scan time: 40ms | Target: <500ms
+2026-02-16 21:13:01,483 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 21:13:06,489 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:13:11,498 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:13:16,503 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:13:21,524 - 
+[PERFORMANCE] Scan time: 39ms | Target: <500ms
+2026-02-16 21:13:26,525 - 
+[PERFORMANCE] Scan time: 31ms | Target: <500ms
+2026-02-16 21:13:31,529 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 21:13:36,548 - 
+[PERFORMANCE] Scan time: 36ms | Target: <500ms
+2026-02-16 21:13:41,547 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:13:46,558 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 21:13:51,563 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:13:56,580 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 21:14:01,604 - 
+[PERFORMANCE] Scan time: 47ms | Target: <500ms
+2026-02-16 21:14:06,593 - 
+[PERFORMANCE] Scan time: 30ms | Target: <500ms
+2026-02-16 21:14:11,594 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:14:16,603 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 21:14:21,636 - 
+[PERFORMANCE] Scan time: 45ms | Target: <500ms
+2026-02-16 21:14:26,626 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:14:31,632 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:14:36,644 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 21:14:41,649 - 
+[PERFORMANCE] Scan time: 24ms | Target: <500ms
+2026-02-16 21:14:46,658 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:14:51,673 - 
+[PERFORMANCE] Scan time: 32ms | Target: <500ms
+2026-02-16 21:14:56,679 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:15:01,684 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:15:06,717 - 
+[PERFORMANCE] Scan time: 49ms | Target: <500ms
+2026-02-16 21:15:11,700 - 
+[PERFORMANCE] Scan time: 26ms | Target: <500ms
+2026-02-16 21:15:16,721 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 21:15:21,714 - 
+[PERFORMANCE] Scan time: 23ms | Target: <500ms
+2026-02-16 21:15:26,741 - 
+[PERFORMANCE] Scan time: 44ms | Target: <500ms
+2026-02-16 21:15:31,733 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms
+2026-02-16 21:15:36,740 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:15:41,765 - 
+[PERFORMANCE] Scan time: 42ms | Target: <500ms
+2026-02-16 21:15:46,776 - 
+[PERFORMANCE] Scan time: 45ms | Target: <500ms
+2026-02-16 21:15:51,789 - 
+[PERFORMANCE] Scan time: 50ms | Target: <500ms
+2026-02-16 21:15:56,774 - 
+[PERFORMANCE] Scan time: 27ms | Target: <500ms
+2026-02-16 21:16:01,781 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:16:06,793 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 21:16:11,799 - 
+[PERFORMANCE] Scan time: 25ms | Target: <500ms
+2026-02-16 21:16:16,813 - 
+[PERFORMANCE] Scan time: 29ms | Target: <500ms
+2026-02-16 21:16:21,828 - 
+[PERFORMANCE] Scan time: 37ms | Target: <500ms
+2026-02-16 21:16:26,837 - 
+[PERFORMANCE] Scan time: 38ms | Target: <500ms
+2026-02-16 21:16:31,834 - 
+[PERFORMANCE] Scan time: 28ms | Target: <500ms

@@ -1,0 +1,36 @@
+{
+    "api_keys": {
+        "the_odds_api": "e0011b66aa18f77175a39397731e3232",
+        "coingecko": null,
+        "optic_odds": null,
+        "oddsjam": null,
+        "betfair": null,
+        "kalshi": null,
+        "coinapi": null
+    },
+    "bot_settings": {
+        "stop_loss_percent": 0.5,
+        "check_interval_seconds": 30,
+        "min_edge_percent": 3.0,
+        "max_bet_pct": 0.05,
+        "min_bet_size": 2.0,
+        "max_concurrent_positions": 5,
+        "initial_balance": 100,
+        "autonomous_mode": false,
+        "arbitrage_enabled": true
+    },
+    "arbitrage_settings": {
+        "enabled": true,
+        "min_spread": 0.04,
+        "max_position_pct": 0.10,
+        "scan_interval_seconds": 10,
+        "markets": ["polymarket", "kalshi", "manifold"]
+    },
+    "risk_management": {
+        "max_positions": 5,
+        "max_exposure_per_market": 5,
+        "max_total_exposure": 25,
+        "diversification_required": true
+    }
+}
+

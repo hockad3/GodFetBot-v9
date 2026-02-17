@@ -1,0 +1,20 @@
+{
+    "polymarket": {
+        "private_key": "",
+        "note": "Add your Polymarket private key here for real trading"
+    },
+    "bot_settings": {
+        "balance": 5.0,
+        "check_interval_seconds": 5,
+        "auto_trade_enabled": false,
+        "min_edge_percent": 2.0,
+        "max_bet_size": 1.5,
+        "min_bet_size": 0.25,
+        "max_concurrent_positions": 3
+    },
+    "risk_management": {
+        "stop_loss_percent": 20,
+        "take_profit_percent": 10,
+        "max_daily_loss": 2.0
+    }
+}
